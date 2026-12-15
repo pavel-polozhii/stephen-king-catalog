@@ -1,0 +1,22 @@
+# Candidate adaptations: works based on (P144) a work by Stephen King or Richard Bachman, works "after
+# a work by" King (P1877), and works based on a work King created (P170). Kinds, first date (P577,
+# else start P580), directors, English label and article. Sources are in adaptation_sources.rq.
+SELECT ?work ?workLabel
+  (GROUP_CONCAT(DISTINCT ?kindLabel; separator="|") AS ?kinds)
+  (MIN(?d1) AS ?published) (MIN(?d2) AS ?started)
+  (GROUP_CONCAT(DISTINCT ?directorLabel; separator="|") AS ?directors)
+  (SAMPLE(?articleTitle) AS ?enwiki)
+WHERE {
+  { SELECT DISTINCT ?work WHERE {
+      VALUES ?king { wd:Q39829 wd:Q3495759 }
+      { ?src wdt:P50 ?king . ?work wdt:P144 ?src . }
+      UNION { ?work wdt:P1877 ?king . }
+      UNION { ?src wdt:P170 ?king . ?work wdt:P144 ?src . } } }
+  OPTIONAL { ?work wdt:P31 ?kind . ?kind rdfs:label ?kindLabel . FILTER(LANG(?kindLabel) = "en") }
+  OPTIONAL { ?work wdt:P577 ?d1 . FILTER(isLiteral(?d1)) }
+  OPTIONAL { ?work wdt:P580 ?d2 . FILTER(isLiteral(?d2)) }
+  OPTIONAL { ?work wdt:P57 ?director . ?director rdfs:label ?directorLabel . FILTER(LANG(?directorLabel) IN ("en", "mul")) }
+  OPTIONAL { ?article schema:about ?work ; schema:isPartOf <https://en.wikipedia.org/> ; schema:name ?articleTitle . }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "en,mul". ?work rdfs:label ?workLabel . }
+}
+GROUP BY ?work ?workLabel

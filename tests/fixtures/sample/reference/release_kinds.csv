@@ -1,0 +1,28 @@
+label,kind,priority,reason
+television series season,excluded,1,a season of a series that is listed itself
+television series episode,excluded,1,one episode
+segment of a television episode,excluded,1,part of an episode
+television pilot,excluded,1,pilot of a series
+short film,excluded,1,short films (not a release)
+film series,excluded,1,franchise record; its films are listed one by one
+film project,excluded,1,not released
+unfinished or abandoned film project,excluded,1,not released
+media franchise,excluded,1,franchise record
+miniseries,miniseries,2,
+television series,series,3,
+television film,tv film,4,
+television film broadcast in two parts,tv film,4,
+film,film,5,
+animated film,film,5,
+remake,,9,a remark on another kind; ignored
+comic book,excluded,1,not a screen release
+comic book series,excluded,1,not a screen release
+dramatico-musical work,excluded,1,not a screen release
+fictional human,excluded,1,not a screen release
+literary character,excluded,1,not a screen release
+literary work,excluded,1,not a screen release
+musical theatre character,excluded,1,not a screen release
+operatic character,excluded,1,not a screen release
+radio drama,excluded,1,not a screen release
+television character,excluded,1,not a screen release
+video game,excluded,1,not a screen release

@@ -1,0 +1,11 @@
+/raw/
+.venv/
+__pycache__/
+.pytest_cache/
+*.json.key
+secrets/
+.env
+stephen-king-catalog-*.json
+*service-account*.json
+docs/tableau-guide.md
+docs/key-guide.md

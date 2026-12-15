@@ -1,0 +1,31 @@
+wikidata_id,title,year,kind,status,relation,foreign_remake,book_override,reason
+Q162672,Carrie,1976,film,release,adaptation,no,,
+Q909149,Salem's Lot,1979,miniseries,release,adaptation,no,,
+Q744102,Creepshow,1982,film,release,adaptation,no,,
+Q829996,Cujo,1983,film,release,adaptation,no,,
+Q4179476,The Woman in the Room,1983,film,excluded,,no,,"short film: running time 30 minutes in Wikidata (P2047), recorded as 'film'"
+Q753449,Christine,1983,film,release,adaptation,no,,
+Q130220950,The Mist,1985,,excluded,,no,,not a screen release (video game)
+Q494722,Stand by Me,1986,film,release,adaptation,no,,
+Q908213,Pet Sematary,1989,film,release,adaptation,no,,
+Q387603,Tales from the Darkside: The Movie,1990,film,release,adaptation,no,,
+Q1131225,It,1990,miniseries,release,adaptation,no,,
+Q172241,The Shawshank Redemption,1994,film,release,adaptation,no,,
+Q1637939,Thinner,1996,film,release,adaptation,no,,
+Q17137755,Woh,1998,series,release,remake,yes,,Indian TV series after It (1998)
+Q532461,The Rage: Carrie 2,1999,film,release,sequel,no,,"sequel to Carrie (1976), not a new version of the novel"
+Q1045023,Carrie,2002,tv film,release,remake,no,,new version of Carrie
+Q727223,Salem's Lot,2004,miniseries,release,remake,no,,new version of 'Salem's Lot
+Q695209,The Mist,2007,film,release,adaptation,no,,
+Q45384,Carrie,2013,film,release,remake,no,,new version of Carrie
+Q17050502,Cell,2015,film,release,adaptation,no,,
+Q29479900,The Mist,2017,series,release,remake,no,,new version of The Mist
+Q21647114,The Dark Tower,2017,film,release,adaptation,no,Q280898,based on the whole cycle
+Q56328014,"Mr. Mercedes, season 1",2017,excluded,excluded,,no,,kind: television series season
+Q25136484,It,2017,film,release,remake,no,,new version of It
+Q55102449,Pet Sematary,2019,film,release,remake,no,,new version of Pet Sematary
+Q42726338,It: Chapter Two,2019,film,release,adaptation,no,,"second part of the 2017 adaptation of It, not a remake"
+Q120733524,Pet Sematary: Bloodlines,2023,film,release,prequel,no,,prequel to Pet Sematary (2019)
+Q108552200,Salem's Lot,2024,film,release,remake,no,,new version of 'Salem's Lot
+Q112845107,It: Welcome to Derry,2025,series,release,prequel,no,,series set before the 2017–2019 films
+Q133852728,Carrie,2026,series,release,remake,no,,its article: an American television series

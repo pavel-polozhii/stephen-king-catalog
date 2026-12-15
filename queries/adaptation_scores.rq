@@ -1,0 +1,13 @@
+# Review scores (P444) of every candidate adaptation with who reviewed (P447), the method (P459) and
+# when (P585). Rotten Tomatoes and Metacritic are picked in prepare.
+SELECT ?work ?score ?by ?byLabel ?method ?methodLabel ?when
+WHERE {
+  { SELECT DISTINCT ?work WHERE {
+      VALUES ?king { wd:Q39829 wd:Q3495759 }
+      { ?s wdt:P50 ?king . ?work wdt:P144 ?s . }
+      UNION { ?work wdt:P1877 ?king . }
+      UNION { ?s wdt:P170 ?king . ?work wdt:P144 ?s . } } }
+  ?work p:P444 ?st . ?st ps:P444 ?score .
+  OPTIONAL { ?st pq:P447 ?by } OPTIONAL { ?st pq:P459 ?method } OPTIONAL { ?st pq:P585 ?when }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "en,mul". }
+}

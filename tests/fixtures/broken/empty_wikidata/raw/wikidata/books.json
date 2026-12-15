@@ -1,0 +1,17 @@
+{
+ "head": {
+  "vars": [
+   "work",
+   "workLabel",
+   "kinds",
+   "forms",
+   "firstDate",
+   "authors",
+   "creditedAs",
+   "enwiki"
+  ]
+ },
+ "results": {
+  "bindings": []
+ }
+}

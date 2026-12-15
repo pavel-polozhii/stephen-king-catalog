@@ -1,0 +1,103 @@
+# Every constant of the project. Code and SQL read them from here; nothing is hard-coded.
+# Paths are relative to the repo root.
+
+source:
+  # Wikimedia User-Agent policy: a program name and a way to contact the operator. A contact raises
+  # the limit from 10 to 200 requests a minute (mediawiki.org "Wikimedia APIs/Rate limits").
+  user_agent: "stephen-king-catalog/0.1 (+https://github.com/pavel-polozhii)"
+
+http:
+  timeout_s: 180
+  retries: 4                  # extra attempts after the first one
+  retry_pause_s: 70           # wait before a retry when the server gives no Retry-After
+  max_retry_after_s: 600      # a longer Retry-After is capped at this
+
+wikidata:
+  endpoint: "https://query.wikidata.org/sparql"
+  queries_dir: queries        # every *.rq file here is run, the answer saved as raw/wikidata/<name>.json
+  raw_dir: raw/wikidata
+  pause_s: 65                 # the query service allowed about one heavy query a minute (2026-11-11)
+
+post45:
+  # NYT Hardcover Fiction Bestsellers 1931-2020, CC BY 4.0, Pruett 2022, doi 10.18737/CNJV1733p4520220211.
+  # Pinned to the only commit of the file (2023-05-09) so the bytes never change under us.
+  url: "https://raw.githubusercontent.com/ecds/post45-datasets/cf2b9a910fc18b327aac5f6dae23294a3dd0ca33/nyt_full.tsv"
+  sha256: "45ab98494b1cff21b6f6117a9722ca6f9e9f65aa567c0fbff408b1e3b835ceeb"
+  dest: data/frozen/post45/nyt_full.tsv
+
+wikipedia:
+  api: "https://en.wikipedia.org/w/api.php"
+  page_title: "List of The New York Times number-one books of {year}"
+  first_year: 2021            # 1931-2020 come from Post45
+  raw_dir: raw/wikipedia      # current year and last year until it is frozen
+  frozen_dir: data/frozen/wikipedia   # closed years, in git, never fetched again
+  pause_s: 1
+
+pageviews:
+  url: "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/{article}/monthly/{start}/{end}"
+  first_day: "2015-07-01"     # the service starts here
+  articles: tests/reference/articles.csv
+  raw_dir: raw/pageviews
+  pause_s: 0.5
+
+moves:
+  # Old article names come from "moved page [[A]] to [[B]]" lines in the article's own history.
+  comment_pattern: 'moved page \[\[(?P<old>[^\]]+)\]\] to \[\[(?P<new>[^\]]+)\]\]'
+  raw_dir: raw/moves
+  pause_s: 1
+
+seattle:
+  resource: "https://data.seattle.gov/resource/tmmm-ytt6.json"
+  meta: "https://data.seattle.gov/api/views/tmmm-ytt6.json"
+  # Upper-cased prefixes of the creator field; anchored at the start (with a leading % the query also
+  # returns "Hawking, Stephen", verified 2026-11-11). Co-author spellings come from the reference file.
+  creator_prefixes: ["KING, STEPHEN", "STEPHEN KING", "BACHMAN, RICHARD", "RICHARD BACHMAN"]
+  authors: tests/reference/seattle_authors.csv
+  group_by: [title, creator, materialtype, usageclass, checkouttype, checkoutyear, checkoutmonth]
+  page_size: 50000
+  raw_dir: raw/seattle
+  pause_s: 5
+
+prepare:
+  sheets_dir: data/sheets
+  reference_dir: tests/reference
+  # Post45: exact author strings of King, Bachman and King with co-authors (verified 2026-11-11).
+  # A pattern would also catch Barbara Kingsolver and Laurie R. King.
+  post45_authors: ["Stephen King", "Richard Bachman", "Stephen King and Peter Straub",
+                   "Stephen King and Owen King", "Stephen King and Richard Chizmar", "Step hen King",
+                   "Stephen King."]
+  post45_last_year: 2020
+  # Wikipedia rows whose author cell matches this are King's (co-written books too).
+  wikipedia_author_pattern: '(?i)\b(stephen king|richard bachman)\b'
+  wikipedia_week_link: 'best-sellers/(\d{4})/(\d{2})/(\d{2})/'
+  wikipedia_section: "==Fiction=="
+  closed_year_weeks: [52, 53]
+  # Book-like Wikidata records: these forms, or no form with one of these kinds (candidates only).
+  candidate_forms: ["novel", "novella", "short story collection", "novella collection"]
+  candidate_kinds_without_form: ["literary work", "written work", "serialized fiction", "unfinished novel", "novel series"]
+  edition_kinds: ["version, edition or translation", "book edition", "original edition", "audiobook"]
+  king_ids: [Q39829, Q3495759]   # Stephen King, his pen name Richard Bachman
+  no_book_title: "story / not among books"   # book_title of a release with no book
+  coauthor_signature_prefix: "King with"     # signature of a co-written book (books.csv)
+  counted_relations: [adaptation, remake]     # adaptations_n counts these; sequels and prequels are listed, not counted
+  rotten_tomatoes: {reviewer: Q105584, method: Q108403393}   # Tomatometer score, "94%"
+  metacritic: {reviewer: Q150248, method: Q106515043}        # Metascore, "86/100"
+  max_missing_share: 0.05      # known books (or releases) absent from Wikidata above this share -> red
+  window_months: 12            # in_last12_* flags
+  seattle_material_kinds: {BOOK: print, LARGEPRINT: print, REGPRINT: print, EBOOK: ebook,
+                           AUDIOBOOK: audio, SOUNDDISC: audio, SOUNDREC: audio}   # anything else: other
+  seattle_stale_days: 45       # assumption (docs/data-notes.md): monthly data set, no history available
+
+checks:
+  wikipedia_stale_days: 35     # volunteers update the lists every one or two weeks (2026-11-11)
+
+sheets:                           # the shared sheet writer (docs/write.md) reads these
+  chunk_bytes: 2000000            # Google's recommended payload per request
+  request_timeout_s: 180
+  quota_pause_s: 65               # Google allows 60 read requests per minute per user (429 above it)
+  stage_prefix: "_stage_"
+  tables: [books, adaptations, bestseller_weeks, interest, cleaning_log, meta]   # tab order = this order
+  key_file: "~/.secrets/nyc-rideshare-sheets.json"   # the same Google service account as the rides project (2026-11-11)
+  targets:                        # target -> environment variable holding that Google Sheet's id
+    test: "SHEET_ID_TEST"
+    live: "SHEET_ID_LIVE"

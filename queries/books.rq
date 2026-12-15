@@ -1,0 +1,24 @@
+# Candidate books: every work whose author (P50) is Stephen King (Q39829) or his pen name Richard
+# Bachman (Q3495759), with its kinds (P31), form (P7937: novel, novella, collection...), first
+# publication date, authors with the name they were credited as (P1932), label and English article.
+# The approved book list in tests/reference/ decides what is a book; this only finds candidates.
+SELECT ?work ?workLabel
+  (GROUP_CONCAT(DISTINCT ?kindLabel; separator="|") AS ?kinds)
+  (GROUP_CONCAT(DISTINCT ?formLabel; separator="|") AS ?forms)
+  (MIN(?date) AS ?firstDate)
+  (GROUP_CONCAT(DISTINCT ?authorLabel; separator="|") AS ?authors)
+  (GROUP_CONCAT(DISTINCT ?statedAs; separator="|") AS ?creditedAs)
+  (SAMPLE(?articleTitle) AS ?enwiki)
+WHERE {
+  VALUES ?king { wd:Q39829 wd:Q3495759 }
+  ?work wdt:P50 ?king .
+  OPTIONAL { ?work wdt:P31 ?kind . ?kind rdfs:label ?kindLabel . FILTER(LANG(?kindLabel) = "en") }
+  OPTIONAL { ?work wdt:P7937 ?form . ?form rdfs:label ?formLabel . FILTER(LANG(?formLabel) = "en") }
+  OPTIONAL { ?work wdt:P577 ?date . FILTER(isLiteral(?date)) }
+  OPTIONAL { ?work p:P50 ?credit . ?credit ps:P50 ?author . ?author rdfs:label ?authorLabel .
+             FILTER(LANG(?authorLabel) = "en")
+             OPTIONAL { ?credit pq:P1932 ?statedAs } }
+  OPTIONAL { ?article schema:about ?work ; schema:isPartOf <https://en.wikipedia.org/> ; schema:name ?articleTitle . }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "en,mul". ?work rdfs:label ?workLabel . }
+}
+GROUP BY ?work ?workLabel

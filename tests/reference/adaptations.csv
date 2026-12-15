@@ -1,0 +1,130 @@
+wikidata_id,title,year,kind,status,relation,foreign_remake,book_override,reason
+Q85750774,Carrie,1974,excluded,excluded,,no,,kind: film series|media franchise
+Q162672,Carrie,1976,film,release,adaptation,no,,
+Q909149,Salem's Lot,1979,miniseries,release,adaptation,no,,
+Q186341,The Shining,1980,film,release,adaptation,no,,
+Q744102,Creepshow,1982,film,release,adaptation,no,,
+Q4097769,The Boogeyman,1982,excluded,excluded,,no,,kind: short film
+Q829996,Cujo,1983,film,release,adaptation,no,,
+Q4068107,Disciples of the Crow,1983,excluded,excluded,,no,,kind: short film
+Q466792,The Dead Zone,1983,film,release,adaptation,no,,
+Q4179476,The Woman in the Room,1983,film,excluded,,no,,"short film: running time 30 minutes in Wikidata (P2047), recorded as 'film'"
+Q753449,Christine,1983,film,release,adaptation,no,,
+Q467953,Children of the Corn,1984,film,release,adaptation,no,,
+Q848503,Firestarter,1984,film,release,adaptation,no,,
+Q1071567,Cat's Eye,1985,film,release,adaptation,no,,
+Q130220950,The Mist,1985,,excluded,,no,,not a screen release (video game)
+Q1198033,Silver Bullet,1985,film,release,adaptation,no,,
+Q4438357,Battle,1986,film,excluded,,no,,"short film: running time 10 minutes in Wikidata (P2047), recorded as 'film'"
+Q16210471,Gramma,1986,excluded,excluded,,no,,kind: segment of a television episode
+Q46637,Maximum Overdrive,1986,film,release,adaptation,no,,
+Q494722,Stand by Me,1986,film,release,adaptation,no,,
+Q1139518,Creepshow 2,1987,film,release,adaptation,no,,
+Q1058512,The Running Man,1987,film,release,adaptation,no,,
+Q908213,Pet Sematary,1989,film,release,adaptation,no,,
+Q725552,Misery,1990,film,release,adaptation,no,,
+Q387603,Tales from the Darkside: The Movie,1990,film,release,adaptation,no,,
+Q944115,Graveyard Shift,1990,film,release,adaptation,no,,
+Q1131225,It,1990,miniseries,release,adaptation,no,,
+Q303539,Sometimes They Come Back,1991,tv film,release,adaptation,no,,"made for CBS (infobox network), recorded in Wikidata as a film"
+Q112838268,The Dark Half,1992,,excluded,,no,,not a screen release (video game)
+Q1196384,The Lawnmower Man,1992,film,release,adaptation,no,,
+Q1660749,Needful Things,1993,film,release,adaptation,no,,
+Q1779032,The Tommyknockers,1993,miniseries,release,adaptation,no,,
+Q940066,The Dark Half,1993,film,release,adaptation,no,,
+Q7403993,Salem's Lot,1994,,excluded,,no,,not a screen release (radio drama)
+Q1752538,The Stand,1994,miniseries,release,adaptation,no,,
+Q172241,The Shawshank Redemption,1994,film,release,adaptation,no,,
+Q625770,The Langoliers,1995,miniseries,release,adaptation,no,,
+Q1660446,The Mangler,1995,film,release,adaptation,no,,
+Q1236347,Dolores Claiborne,1995,film,release,adaptation,no,,
+Q338012,Children of the Corn IV: The Gathering,1996,film,release,sequel,no,,"fourth film of the series, not a new version"
+Q1637939,Thinner,1996,film,release,adaptation,no,,
+Q1536734,Quicksilver Highway,1997,tv film,release,adaptation,no,,
+Q2060440,The Night Flier,1997,film,release,adaptation,no,,
+Q2082466,Trucks,1997,tv film,release,remake,no,,new version of Trucks
+Q1811161,The Shining,1997,miniseries,release,remake,no,,new version of The Shining
+Q17137755,Woh,1998,series,release,remake,yes,,Indian TV series after It (1998)
+Q570004,Apt Pupil,1998,film,release,adaptation,no,,
+Q532461,The Rage: Carrie 2,1999,film,release,sequel,no,,"sequel to Carrie (1976), not a new version of the novel"
+Q208263,The Green Mile,1999,film,release,adaptation,no,,
+Q780434,Hearts in Atlantis,2001,film,release,adaptation,no,,
+Q1045023,Carrie,2002,tv film,release,remake,no,,new version of Carrie
+Q4327790,Night Surf,2002,film,excluded,,no,,"short film (Dollar Baby, 2002) per its Wikipedia article"
+Q1180873,The Dead Zone,2002,series,release,remake,no,,new version of The Dead Zone
+Q6308185,Julie Ganapathi,2003,film,release,remake,yes,,Tamil film after Misery (2003)
+Q1256231,Dreamcatcher,2003,film,release,adaptation,no,,
+Q29969045,Autopsy Room Four,2003,excluded,excluded,,no,,kind: short film
+Q2151916,Riding the Bullet,2004,film,release,adaptation,no,,
+Q472165,Secret Window,2004,film,release,adaptation,no,,
+Q727223,Salem's Lot,2004,miniseries,release,remake,no,,new version of 'Salem's Lot
+Q3283155,The Mangler Reborn,2005,film,release,sequel,no,,sequel to The Mangler (1995)
+Q26196819,Gotham Café,2005,excluded,excluded,,no,,kind: short film
+Q785379,Stephen King's Desperation,2006,tv film,release,adaptation,no,,
+Q1989813,Nightmares & Dreamscapes: From the Stories of Stephen King,2006,miniseries,release,adaptation,no,,"anthology of eight stories; only one of them (Battleground) was filmed before, so it is not a new version of a book"
+Q3877535,No Smoking,2007,film,release,remake,yes,,"Hindi film after Quitters, Inc. (2007)"
+Q203560,1408,2007,film,release,adaptation,no,,
+Q695209,The Mist,2007,film,release,adaptation,no,,
+Q2555347,Children of the Corn,2009,tv film,release,remake,no,,new version of Children of the Corn
+Q907787,Dolan's Cadillac,2009,film,release,adaptation,no,,
+Q120900642,Everything's Eventual,2009,film,release,adaptation,no,,
+Q864422,Haven,2010,series,release,adaptation,no,,
+Q2118561,Bag of Bones,2011,miniseries,release,adaptation,no,,
+Q2947967,Under the Dome,2013,series,release,adaptation,no,,
+Q45384,Carrie,2013,film,release,remake,no,,new version of Carrie
+Q18150326,A Good Marriage,2014,film,release,adaptation,no,,
+Q18204572,Big Driver,2014,tv film,release,adaptation,no,,
+Q16664100,Mercy,2014,film,release,adaptation,no,,
+Q17050502,Cell,2015,film,release,adaptation,no,,
+Q21528692,11.22.63,2016,miniseries,release,adaptation,no,,
+Q41156544,1922,2017,film,release,adaptation,no,,
+Q27940451,Gerald's Game,2017,film,release,adaptation,no,,
+Q33768178,Jordan Hates the Writing,2017,film,excluded,,no,,"parody of The Shining from a web series, not an adaptation"
+Q86667991,My Pretty Pony,2017,excluded,excluded,,no,,kind: short film
+Q29479900,The Mist,2017,series,release,remake,no,,new version of The Mist
+Q21647114,The Dark Tower,2017,film,release,adaptation,no,Q280898,based on the whole cycle
+Q29021219,Mr. Mercedes,2017,series,release,adaptation,no,,
+Q56328014,"Mr. Mercedes, season 1",2017,excluded,excluded,,no,,kind: television series season
+Q25136484,It,2017,film,release,remake,no,,new version of It
+Q60977981,"Mr. Mercedes, season 2",2018,excluded,excluded,,no,,kind: television series season
+Q56241212,In the Tall Grass,2019,film,release,adaptation,no,,
+Q55102449,Pet Sematary,2019,film,release,remake,no,,new version of Pet Sematary
+Q42726338,It: Chapter Two,2019,film,release,adaptation,no,,"second part of the 2017 adaptation of It, not a remake"
+Q56881169,Doctor Sleep,2019,film,release,adaptation,no,,
+Q59622879,The Outsider,2020,miniseries,release,adaptation,no,,
+Q102282310,Children of the Corn,2020,film,release,remake,no,,new version of Children of the Corn
+Q61774261,The Stand,2020,miniseries,release,remake,no,,new version of The Stand
+Q63606593,Graduation Afternoon,2020,film,excluded,,no,,short film (Dollar Baby) per its Wikipedia article
+Q63079428,Lisey's Story,2021,miniseries,release,adaptation,no,,
+Q106040614,Chapelwaite,2021,series,release,adaptation,no,,
+Q61883109,Firestarter,2022,film,release,remake,no,,new version of Firestarter
+Q114738052,The Weight of Blood,2022,,excluded,,no,,not a screen release (literary work)
+Q111594409,Mr. Harrigan's Phone,2022,film,release,adaptation,no,,
+Q111530175,The Boogeyman,2023,film,release,adaptation,no,,
+Q120733524,Pet Sematary: Bloodlines,2023,film,release,prequel,no,,prequel to Pet Sematary (2019)
+Q123169098,The Life of Chuck,2024,film,release,adaptation,no,,
+Q108552200,Salem's Lot,2024,film,release,remake,no,,new version of 'Salem's Lot
+Q124841936,The Monkey,2025,film,release,adaptation,no,,
+Q131424584,The Institute,2025,series,release,adaptation,no,,
+Q126511469,The Long Walk,2025,film,release,adaptation,no,,
+Q112845107,It: Welcome to Derry,2025,series,release,prequel,no,,series set before the 2017–2019 films
+Q125449414,The Running Man,2025,film,release,remake,no,,new version of The Running Man
+Q136721343,The Great Swirling Apparatus of Our Planet's Function,2025,excluded,excluded,,no,,kind: television series episode
+Q133852728,Carrie,2026,series,release,remake,no,,its article: an American television series
+Q5046194,Carrie,,,excluded,,no,,not a screen release (dramatico-musical work)
+Q4159357,Children of the Corn,,excluded,excluded,,no,,kind: film series
+Q63489547,Danny Torrance,,,excluded,,no,,not a screen release (operatic character|fictional human)
+Q63489550,Dick Hallorann,,,excluded,,no,,not a screen release (operatic character|fictional human)
+Q16991920,Dolores Claiborne,,,excluded,,no,,not a screen release (dramatico-musical work)
+Q60193309,From a Buick 8,,excluded,excluded,,no,,kind: film project
+Q63489552,Jack Torrance,,,excluded,,no,,not a screen release (operatic character|fictional human)
+Q65422599,Lisey's Story,,excluded,excluded,,no,,kind: unfinished or abandoned film project
+Q114817861,Madison Washington,,,excluded,,no,,not a screen release (literary character|fictional human)
+Q116265702,Misery,,,excluded,,no,,not a screen release (literary work)
+Q63884031,Miss Gardner,,,excluded,,no,,not a screen release (fictional human|musical theatre character)
+Q77226045,The Dark Tower,,excluded,excluded,,no,,kind: television pilot
+Q2067840,The Dark Tower,,,excluded,,no,,not a screen release (comic book)
+Q25218646,The Shining,,,excluded,,no,,not a screen release (dramatico-musical work)
+Q7766209,The Stand,,,excluded,,no,,not a screen release (literary work|comic book series)
+Q63489559,Wendy Torrance,,,excluded,,no,,not a screen release (operatic character|fictional human)
+Q116767948,Yah,,,excluded,,no,,not a screen release (television character)

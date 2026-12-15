@@ -1,0 +1,1329 @@
+{
+ "head": {
+  "vars": [
+   "work",
+   "src",
+   "srcLabel",
+   "srcAuthor",
+   "srcDate",
+   "parent",
+   "parentLabel",
+   "parentDate"
+  ]
+ },
+ "results": {
+  "bindings": [
+   {
+    "src": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q968314"
+    },
+    "parent": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q471024"
+    },
+    "parentDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1982-08-01T00:00:00Z"
+    },
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q172241"
+    },
+    "srcAuthor": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q39829"
+    },
+    "srcDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1982-08-01T00:00:00Z"
+    },
+    "srcLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Rita Hayworth and Shawshank Redemption"
+    },
+    "parentLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Different Seasons"
+    }
+   },
+   {
+    "src": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q968314"
+    },
+    "parent": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3973197"
+    },
+    "parentDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2009-01-01T00:00:00Z"
+    },
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q172241"
+    },
+    "srcAuthor": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q39829"
+    },
+    "srcDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1982-08-01T00:00:00Z"
+    },
+    "srcLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Rita Hayworth and Shawshank Redemption"
+    },
+    "parentLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Stephen King Goes to the Movies"
+    }
+   },
+   {
+    "src": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1214391"
+    },
+    "parent": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q471024"
+    },
+    "parentDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1982-08-01T00:00:00Z"
+    },
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q494722"
+    },
+    "srcAuthor": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q39829"
+    },
+    "srcDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1982-01-01T00:00:00Z"
+    },
+    "srcLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "The Body"
+    },
+    "parentLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Different Seasons"
+    }
+   },
+   {
+    "src": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q2344912"
+    },
+    "parent": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q590171"
+    },
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q130220950"
+    },
+    "srcAuthor": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q39829"
+    },
+    "srcDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1980-08-01T00:00:00Z"
+    },
+    "srcLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "The Mist"
+    },
+    "parentLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Vokrug sveta"
+    }
+   },
+   {
+    "src": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q2344912"
+    },
+    "parent": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q719708"
+    },
+    "parentDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1980-08-01T00:00:00Z"
+    },
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q130220950"
+    },
+    "srcAuthor": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q39829"
+    },
+    "srcDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1980-08-01T00:00:00Z"
+    },
+    "srcLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "The Mist"
+    },
+    "parentLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Dark Forces"
+    }
+   },
+   {
+    "src": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q2344912"
+    },
+    "parent": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q719708"
+    },
+    "parentDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1980-10-01T00:00:00Z"
+    },
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q130220950"
+    },
+    "srcAuthor": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q39829"
+    },
+    "srcDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1980-08-01T00:00:00Z"
+    },
+    "srcLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "The Mist"
+    },
+    "parentLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Dark Forces"
+    }
+   },
+   {
+    "src": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q2344912"
+    },
+    "parent": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q874295"
+    },
+    "parentDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1985-06-21T00:00:00Z"
+    },
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q130220950"
+    },
+    "srcAuthor": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q39829"
+    },
+    "srcDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1980-08-01T00:00:00Z"
+    },
+    "srcLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "The Mist"
+    },
+    "parentLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Skeleton Crew"
+    }
+   },
+   {
+    "src": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q2344912"
+    },
+    "parent": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q590171"
+    },
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q29479900"
+    },
+    "srcAuthor": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q39829"
+    },
+    "srcDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1980-08-01T00:00:00Z"
+    },
+    "srcLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "The Mist"
+    },
+    "parentLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Vokrug sveta"
+    }
+   },
+   {
+    "src": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q2344912"
+    },
+    "parent": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q719708"
+    },
+    "parentDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1980-08-01T00:00:00Z"
+    },
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q29479900"
+    },
+    "srcAuthor": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q39829"
+    },
+    "srcDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1980-08-01T00:00:00Z"
+    },
+    "srcLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "The Mist"
+    },
+    "parentLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Dark Forces"
+    }
+   },
+   {
+    "src": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q2344912"
+    },
+    "parent": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q719708"
+    },
+    "parentDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1980-10-01T00:00:00Z"
+    },
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q29479900"
+    },
+    "srcAuthor": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q39829"
+    },
+    "srcDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1980-08-01T00:00:00Z"
+    },
+    "srcLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "The Mist"
+    },
+    "parentLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Dark Forces"
+    }
+   },
+   {
+    "src": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q2344912"
+    },
+    "parent": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q874295"
+    },
+    "parentDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1985-06-21T00:00:00Z"
+    },
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q29479900"
+    },
+    "srcAuthor": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q39829"
+    },
+    "srcDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1980-08-01T00:00:00Z"
+    },
+    "srcLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "The Mist"
+    },
+    "parentLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Skeleton Crew"
+    }
+   },
+   {
+    "src": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q2344912"
+    },
+    "parent": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q590171"
+    },
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q695209"
+    },
+    "srcAuthor": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q39829"
+    },
+    "srcDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1980-08-01T00:00:00Z"
+    },
+    "srcLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "The Mist"
+    },
+    "parentLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Vokrug sveta"
+    }
+   },
+   {
+    "src": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q2344912"
+    },
+    "parent": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q719708"
+    },
+    "parentDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1980-08-01T00:00:00Z"
+    },
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q695209"
+    },
+    "srcAuthor": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q39829"
+    },
+    "srcDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1980-08-01T00:00:00Z"
+    },
+    "srcLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "The Mist"
+    },
+    "parentLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Dark Forces"
+    }
+   },
+   {
+    "src": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q2344912"
+    },
+    "parent": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q719708"
+    },
+    "parentDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1980-10-01T00:00:00Z"
+    },
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q695209"
+    },
+    "srcAuthor": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q39829"
+    },
+    "srcDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1980-08-01T00:00:00Z"
+    },
+    "srcLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "The Mist"
+    },
+    "parentLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Dark Forces"
+    }
+   },
+   {
+    "src": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q2344912"
+    },
+    "parent": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q874295"
+    },
+    "parentDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1985-06-21T00:00:00Z"
+    },
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q695209"
+    },
+    "srcAuthor": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q39829"
+    },
+    "srcDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1980-08-01T00:00:00Z"
+    },
+    "srcLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "The Mist"
+    },
+    "parentLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Skeleton Crew"
+    }
+   },
+   {
+    "src": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3823287"
+    },
+    "parent": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q137731223"
+    },
+    "parentDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1968-01-01T00:00:00Z"
+    },
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q387603"
+    },
+    "srcAuthor": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q35610"
+    },
+    "srcDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1892-01-01T00:00:00Z"
+    },
+    "srcLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Lot No. 249"
+    },
+    "parentLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Hauntings: Tales of the Supernatural"
+    }
+   },
+   {
+    "src": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3823287"
+    },
+    "parent": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q138028690"
+    },
+    "parentDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1957-01-01T00:00:00Z"
+    },
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q387603"
+    },
+    "srcAuthor": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q35610"
+    },
+    "srcDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1892-01-01T00:00:00Z"
+    },
+    "srcLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Lot No. 249"
+    },
+    "parentLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Best Horror Stories"
+    }
+   },
+   {
+    "src": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q4179477"
+    },
+    "parent": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q262540"
+    },
+    "parentDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1978-01-01T00:00:00Z"
+    },
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q4179476"
+    },
+    "srcAuthor": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q39829"
+    },
+    "srcDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1980-01-01T00:00:00Z"
+    },
+    "srcLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "The Woman in the Room"
+    },
+    "parentLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Night Shift"
+    }
+   },
+   {
+    "src": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q4235908"
+    },
+    "parent": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1189602"
+    },
+    "parentDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2008-11-11T00:00:00Z"
+    },
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q387603"
+    },
+    "srcAuthor": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q39829"
+    },
+    "srcDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1977-03-01T00:00:00Z"
+    },
+    "srcLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "The Cat from Hell"
+    },
+    "parentLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Just After Sunset"
+    }
+   },
+   {
+    "src": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q16237372"
+    },
+    "parent": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q5518979"
+    },
+    "parentDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1972-11-01T00:00:00Z"
+    },
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q744102"
+    },
+    "srcAuthor": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q39829"
+    },
+    "srcDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1979-07-01T00:00:00Z"
+    },
+    "srcLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "The Crate"
+    },
+    "parentLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Gallery"
+    }
+   },
+   {
+    "src": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q16237372"
+    },
+    "parent": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q137843620"
+    },
+    "parentDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1981-01-01T00:00:00Z"
+    },
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q744102"
+    },
+    "srcAuthor": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q39829"
+    },
+    "srcDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1979-07-01T00:00:00Z"
+    },
+    "srcLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "The Crate"
+    },
+    "parentLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "The Arbor House Treasury of Horror and the Supernatural"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q753449"
+    },
+    "src": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q250123"
+    },
+    "srcAuthor": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q39829"
+    },
+    "srcDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1983-04-29T00:00:00Z"
+    },
+    "srcLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Christine"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q21647114"
+    },
+    "src": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q280898"
+    },
+    "srcAuthor": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q39829"
+    },
+    "srcDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1982-01-01T00:00:00Z"
+    },
+    "srcLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "The Dark Tower"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q17050502"
+    },
+    "src": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q469889"
+    },
+    "srcAuthor": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q39829"
+    },
+    "srcDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2006-01-24T00:00:00Z"
+    },
+    "srcLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Cell"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q112845107"
+    },
+    "src": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q602288"
+    },
+    "srcAuthor": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q39829"
+    },
+    "srcDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1986-09-15T00:00:00Z"
+    },
+    "srcLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "It"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q42726338"
+    },
+    "src": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q602288"
+    },
+    "srcAuthor": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q39829"
+    },
+    "srcDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1986-09-15T00:00:00Z"
+    },
+    "srcLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "It"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q25136484"
+    },
+    "src": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q602288"
+    },
+    "srcAuthor": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q39829"
+    },
+    "srcDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1986-09-15T00:00:00Z"
+    },
+    "srcLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "It"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q17137755"
+    },
+    "src": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q602288"
+    },
+    "srcAuthor": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q39829"
+    },
+    "srcDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1986-09-15T00:00:00Z"
+    },
+    "srcLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "It"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1131225"
+    },
+    "src": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q602288"
+    },
+    "srcAuthor": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q39829"
+    },
+    "srcDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1986-09-15T00:00:00Z"
+    },
+    "srcLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "It"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q45384"
+    },
+    "src": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q623394"
+    },
+    "srcAuthor": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q39829"
+    },
+    "srcDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1974-04-05T00:00:00Z"
+    },
+    "srcLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Carrie"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q133852728"
+    },
+    "src": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q623394"
+    },
+    "srcAuthor": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q39829"
+    },
+    "srcDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1974-04-05T00:00:00Z"
+    },
+    "srcLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Carrie"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1045023"
+    },
+    "src": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q623394"
+    },
+    "srcAuthor": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q39829"
+    },
+    "srcDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1974-04-05T00:00:00Z"
+    },
+    "srcLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Carrie"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q532461"
+    },
+    "src": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q623394"
+    },
+    "srcAuthor": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q39829"
+    },
+    "srcDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1974-04-05T00:00:00Z"
+    },
+    "srcLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Carrie"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q162672"
+    },
+    "src": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q623394"
+    },
+    "srcAuthor": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q39829"
+    },
+    "srcDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1974-04-05T00:00:00Z"
+    },
+    "srcLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Carrie"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q120733524"
+    },
+    "src": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q742226"
+    },
+    "srcAuthor": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q39829"
+    },
+    "srcDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1983-11-14T00:00:00Z"
+    },
+    "srcLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Pet Sematary"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q55102449"
+    },
+    "src": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q742226"
+    },
+    "srcAuthor": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q39829"
+    },
+    "srcDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1983-11-14T00:00:00Z"
+    },
+    "srcLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Pet Sematary"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q908213"
+    },
+    "src": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q742226"
+    },
+    "srcAuthor": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q39829"
+    },
+    "srcDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1983-11-14T00:00:00Z"
+    },
+    "srcLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Pet Sematary"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q108552200"
+    },
+    "src": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q753290"
+    },
+    "srcAuthor": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q39829"
+    },
+    "srcDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1975-10-17T00:00:00Z"
+    },
+    "srcLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "'Salem's Lot"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q909149"
+    },
+    "src": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q753290"
+    },
+    "srcAuthor": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q39829"
+    },
+    "srcDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1975-10-17T00:00:00Z"
+    },
+    "srcLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "'Salem's Lot"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q727223"
+    },
+    "src": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q753290"
+    },
+    "srcAuthor": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q39829"
+    },
+    "srcDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1975-10-17T00:00:00Z"
+    },
+    "srcLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "'Salem's Lot"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q829996"
+    },
+    "src": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q835739"
+    },
+    "srcAuthor": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q39829"
+    },
+    "srcDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1981-09-08T00:00:00Z"
+    },
+    "srcLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Cujo"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q744102"
+    },
+    "src": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q7979364"
+    },
+    "srcAuthor": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q39829"
+    },
+    "srcDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1976-01-01T00:00:00Z"
+    },
+    "srcLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Weeds"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q56328014"
+    },
+    "src": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q15222347"
+    },
+    "srcAuthor": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q39829"
+    },
+    "srcDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2014-06-03T00:00:00Z"
+    },
+    "srcLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Mr. Mercedes"
+    }
+   }
+  ]
+ }
+}

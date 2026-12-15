@@ -1,0 +1,17 @@
+# For every candidate adaptation: each "based on" (P144) source with its author, date, and the
+# collection or work it is part of / published in (P361, P1433), so a film from a story links to the
+# collection. One row per adaptation × source × parent.
+SELECT ?work ?src ?srcLabel ?srcAuthor ?srcDate ?parent ?parentLabel ?parentDate
+WHERE {
+  { SELECT DISTINCT ?work WHERE {
+      VALUES ?king { wd:Q39829 wd:Q3495759 }
+      { ?s wdt:P50 ?king . ?work wdt:P144 ?s . }
+      UNION { ?work wdt:P1877 ?king . }
+      UNION { ?s wdt:P170 ?king . ?work wdt:P144 ?s . } } }
+  ?work wdt:P144 ?src .
+  OPTIONAL { ?src wdt:P50 ?srcAuthor . }
+  OPTIONAL { ?src wdt:P577 ?srcDate . FILTER(isLiteral(?srcDate)) }
+  OPTIONAL { ?src (wdt:P361|wdt:P1433) ?parent .
+             OPTIONAL { ?parent wdt:P577 ?parentDate . FILTER(isLiteral(?parentDate)) } }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "en,mul". }
+}

@@ -1,0 +1,1235 @@
+{
+ "id": "tmmm-ytt6",
+ "name": "Checkouts by Title",
+ "assetType": "dataset",
+ "attribution": "The Seattle Public Library",
+ "attributionLink": "https://www.spl.org",
+ "averageRating": 0,
+ "category": "Community and Culture",
+ "createdAt": 1485895157,
+ "description": "This dataset includes a monthly count of Seattle Public Library checkouts by title for physical and electronic items. The dataset begins with checkouts that occurred in April 2005.",
+ "diciBackend": false,
+ "displayType": "table",
+ "domainCName": "data.seattle.gov",
+ "downloadCount": 157922,
+ "hideFromCatalog": false,
+ "hideFromDataJson": false,
+ "licenseId": "PUBLIC_DOMAIN",
+ "locked": false,
+ "newBackend": true,
+ "numberOfComments": 0,
+ "oid": 38540862,
+ "provenance": "official",
+ "publicationAppendEnabled": false,
+ "publicationDate": 1654284348,
+ "publicationGroup": 14019158,
+ "publicationStage": "published",
+ "rowClass": "",
+ "rowsUpdatedAt": 1788700758,
+ "rowsUpdatedBy": "34p3-xxd9",
+ "tableId": 18720733,
+ "totalTimesRated": 0,
+ "viewCount": 59057,
+ "viewLastModified": 1764974838,
+ "viewType": "tabular",
+ "approvals": [
+  {
+   "reviewedAt": 1486665867,
+   "reviewedAutomatically": true,
+   "state": "approved",
+   "submissionId": 4738535,
+   "submissionObject": "public_audience_request",
+   "submissionOutcome": "change_audience",
+   "submittedAt": 1486665867,
+   "targetAudience": "public",
+   "workflowId": 3127,
+   "submissionDetails": {
+    "permissionType": "READ"
+   },
+   "submissionOutcomeApplication": {
+    "failureCount": 0,
+    "status": "success"
+   },
+   "submitter": {
+    "id": "vzfw-utud",
+    "displayName": "SPL"
+   }
+  },
+  {
+   "message": "The `strict_permissions` flag must be on to enable internal approvals.",
+   "state": "unsubmittable",
+   "targetAudience": "internal",
+   "workflowId": 4739
+  }
+ ],
+ "clientContext": {
+  "clientContextVariables": [],
+  "inheritedVariables": {}
+ },
+ "columns": [
+  {
+   "id": 561321086,
+   "name": "UsageClass",
+   "dataTypeName": "text",
+   "description": "Denotes if item is “physical” or “digital”",
+   "fieldName": "usageclass",
+   "position": 1,
+   "renderTypeName": "text",
+   "tableColumnId": 43199700,
+   "width": 100,
+   "cachedContents": {
+    "non_null": "51804190",
+    "largest": "Physical",
+    "null": "0",
+    "top": [
+     {
+      "item": "Physical",
+      "count": "35751931"
+     },
+     {
+      "item": "Digital",
+      "count": "16052259"
+     }
+    ],
+    "smallest": "Digital",
+    "count": "51804190",
+    "cardinality": "51804190"
+   },
+   "format": {}
+  },
+  {
+   "id": 561321087,
+   "name": "CheckoutType",
+   "dataTypeName": "text",
+   "description": "Denotes the vendor tool used to check out the item.",
+   "fieldName": "checkouttype",
+   "position": 2,
+   "renderTypeName": "text",
+   "tableColumnId": 43199701,
+   "width": 100,
+   "cachedContents": {
+    "non_null": "51804190",
+    "largest": "Zinio",
+    "null": "0",
+    "top": [
+     {
+      "item": "Horizon",
+      "count": "35751931"
+     },
+     {
+      "item": "OverDrive",
+      "count": "14782229"
+     },
+     {
+      "item": "Freegal",
+      "count": "969118"
+     },
+     {
+      "item": "Hoopla",
+      "count": "291737"
+     },
+     {
+      "item": "Zinio",
+      "count": "9175"
+     }
+    ],
+    "smallest": "Freegal",
+    "count": "51804190",
+    "cardinality": "51804190"
+   },
+   "format": {}
+  },
+  {
+   "id": 561321088,
+   "name": "MaterialType",
+   "dataTypeName": "text",
+   "description": "Describes the type of item checked out (examples: book, song movie, music, magazine)",
+   "fieldName": "materialtype",
+   "position": 3,
+   "renderTypeName": "text",
+   "tableColumnId": 43199729,
+   "width": 100,
+   "cachedContents": {
+    "non_null": "51804190",
+    "largest": "VISUAL",
+    "null": "0",
+    "top": [
+     {
+      "item": "BOOK",
+      "count": "25791712"
+     },
+     {
+      "item": "EBOOK",
+      "count": "9685032"
+     },
+     {
+      "item": "AUDIOBOOK",
+      "count": "4697512"
+     },
+     {
+      "item": "SOUNDDISC",
+      "count": "4696701"
+     },
+     {
+      "item": "VIDEODISC",
+      "count": "3996416"
+     },
+     {
+      "item": "SONG",
+      "count": "969118"
+     },
+     {
+      "item": "VIDEOCASS",
+      "count": "499883"
+     },
+     {
+      "item": "MUSIC",
+      "count": "290262"
+     },
+     {
+      "item": "Ebook",
+      "count": "205156"
+     },
+     {
+      "item": "SOUNDCASS",
+      "count": "199761"
+     },
+     {
+      "item": "MIXED",
+      "count": "132966"
+     },
+     {
+      "item": "Audiobook",
+      "count": "123167"
+     },
+     {
+      "item": "MOVIE",
+      "count": "92192"
+     },
+     {
+      "item": "REGPRINT",
+      "count": "74200"
+     },
+     {
+      "item": "TELEVISION",
+      "count": "57730"
+     },
+     {
+      "item": "CR",
+      "count": "52752"
+     },
+     {
+      "item": "VIDEO",
+      "count": "49298"
+     },
+     {
+      "item": "SOUNDDISC, VIDEODISC",
+      "count": "36376"
+     },
+     {
+      "item": "SOUNDREC",
+      "count": "26167"
+     },
+     {
+      "item": "COMIC",
+      "count": "21492"
+     }
+    ],
+    "smallest": "ATLAS",
+    "count": "51804190",
+    "cardinality": "51804190"
+   },
+   "format": {}
+  },
+  {
+   "id": 561321089,
+   "name": "CheckoutYear",
+   "dataTypeName": "number",
+   "description": "The 4-digit year of checkout for this record.",
+   "fieldName": "checkoutyear",
+   "position": 4,
+   "renderTypeName": "number",
+   "tableColumnId": 43199762,
+   "width": 100,
+   "cachedContents": {
+    "non_null": "51804190",
+    "largest": "2026",
+    "null": "0",
+    "top": [
+     {
+      "item": "2017",
+      "count": "2820433"
+     },
+     {
+      "item": "2025",
+      "count": "2814717"
+     },
+     {
+      "item": "2016",
+      "count": "2787319"
+     },
+     {
+      "item": "2015",
+      "count": "2729531"
+     },
+     {
+      "item": "2023",
+      "count": "2676026"
+     },
+     {
+      "item": "2018",
+      "count": "2665098"
+     },
+     {
+      "item": "2014",
+      "count": "2609700"
+     },
+     {
+      "item": "2019",
+      "count": "2589001"
+     },
+     {
+      "item": "2024",
+      "count": "2558970"
+     },
+     {
+      "item": "2022",
+      "count": "2531508"
+     },
+     {
+      "item": "2013",
+      "count": "2513758"
+     },
+     {
+      "item": "2012",
+      "count": "2397811"
+     },
+     {
+      "item": "2011",
+      "count": "2335873"
+     },
+     {
+      "item": "2021",
+      "count": "2242272"
+     },
+     {
+      "item": "2009",
+      "count": "2226650"
+     },
+     {
+      "item": "2010",
+      "count": "2190185"
+     },
+     {
+      "item": "2008",
+      "count": "2136504"
+     },
+     {
+      "item": "2007",
+      "count": "2040106"
+     },
+     {
+      "item": "2026",
+      "count": "1946775"
+     },
+     {
+      "item": "2006",
+      "count": "1938925"
+     }
+    ],
+    "smallest": "2005",
+    "count": "51804190",
+    "cardinality": "51804190"
+   },
+   "format": {
+    "precisionStyle": "standard",
+    "noCommas": "true",
+    "align": "right"
+   }
+  },
+  {
+   "id": 561321090,
+   "name": "CheckoutMonth",
+   "dataTypeName": "number",
+   "description": "The month of checkout for this record.",
+   "fieldName": "checkoutmonth",
+   "position": 5,
+   "renderTypeName": "number",
+   "tableColumnId": 43199775,
+   "width": 100,
+   "cachedContents": {
+    "non_null": "51804190",
+    "largest": "12",
+    "null": "0",
+    "top": [
+     {
+      "item": "8",
+      "count": "4477308"
+     },
+     {
+      "item": "1",
+      "count": "4443483"
+     },
+     {
+      "item": "3",
+      "count": "4428218"
+     },
+     {
+      "item": "7",
+      "count": "4414001"
+     },
+     {
+      "item": "4",
+      "count": "4344408"
+     },
+     {
+      "item": "6",
+      "count": "4319045"
+     },
+     {
+      "item": "5",
+      "count": "4311921"
+     },
+     {
+      "item": "2",
+      "count": "4287319"
+     },
+     {
+      "item": "10",
+      "count": "4264667"
+     },
+     {
+      "item": "11",
+      "count": "4224980"
+     },
+     {
+      "item": "9",
+      "count": "4146649"
+     },
+     {
+      "item": "12",
+      "count": "4142191"
+     }
+    ],
+    "smallest": "1",
+    "count": "51804190",
+    "cardinality": "51804190"
+   },
+   "format": {
+    "precisionStyle": "standard",
+    "noCommas": "true",
+    "align": "right"
+   }
+  },
+  {
+   "id": 561321091,
+   "name": "Checkouts",
+   "dataTypeName": "number",
+   "description": "A count of the number of times the title was checked out within the “Checkout Month”. ",
+   "fieldName": "checkouts",
+   "position": 6,
+   "renderTypeName": "number",
+   "tableColumnId": 43199908,
+   "width": 100,
+   "cachedContents": {
+    "non_null": "51804190",
+    "largest": "4903",
+    "null": "0",
+    "top": [
+     {
+      "item": "1",
+      "count": "24823430"
+     },
+     {
+      "item": "2",
+      "count": "9818187"
+     },
+     {
+      "item": "3",
+      "count": "5093770"
+     },
+     {
+      "item": "4",
+      "count": "3117267"
+     },
+     {
+      "item": "5",
+      "count": "2036678"
+     },
+     {
+      "item": "6",
+      "count": "1414407"
+     },
+     {
+      "item": "7",
+      "count": "1022619"
+     },
+     {
+      "item": "8",
+      "count": "763065"
+     },
+     {
+      "item": "9",
+      "count": "586066"
+     },
+     {
+      "item": "10",
+      "count": "460055"
+     },
+     {
+      "item": "11",
+      "count": "368138"
+     },
+     {
+      "item": "12",
+      "count": "298146"
+     },
+     {
+      "item": "13",
+      "count": "244615"
+     },
+     {
+      "item": "14",
+      "count": "201805"
+     },
+     {
+      "item": "15",
+      "count": "169325"
+     },
+     {
+      "item": "16",
+      "count": "142431"
+     },
+     {
+      "item": "17",
+      "count": "120751"
+     },
+     {
+      "item": "18",
+      "count": "103794"
+     },
+     {
+      "item": "19",
+      "count": "89563"
+     },
+     {
+      "item": "20",
+      "count": "77565"
+     }
+    ],
+    "smallest": "1",
+    "count": "51804190",
+    "cardinality": "51804190"
+   },
+   "format": {
+    "precisionStyle": "standard",
+    "noCommas": "false",
+    "align": "right"
+   }
+  },
+  {
+   "id": 561321092,
+   "name": "Title",
+   "dataTypeName": "text",
+   "description": "The full title and subtitle of an individual item",
+   "fieldName": "title",
+   "position": 7,
+   "renderTypeName": "text",
+   "tableColumnId": 43199910,
+   "width": 100,
+   "cachedContents": {
+    "non_null": "51804190",
+    "largest": "龟兔赛跑 / The Tortoise And The Hare",
+    "null": "0",
+    "top": [
+     {
+      "item": "<Unknown Title>",
+      "count": "72651"
+     },
+     {
+      "item": "Greatest hits",
+      "count": "4743"
+     },
+     {
+      "item": "Live",
+      "count": "1481"
+     },
+     {
+      "item": "Jane Eyre",
+      "count": "1433"
+     },
+     {
+      "item": "Treasure Island",
+      "count": "1383"
+     },
+     {
+      "item": "Anna Karenina",
+      "count": "1335"
+     },
+     {
+      "item": "Emma",
+      "count": "1254"
+     },
+     {
+      "item": "Sanctuary",
+      "count": "1242"
+     },
+     {
+      "item": "Macbeth",
+      "count": "1126"
+     },
+     {
+      "item": "Home",
+      "count": "1116"
+     },
+     {
+      "item": "Northanger Abbey",
+      "count": "1105"
+     },
+     {
+      "item": "Peter Pan",
+      "count": "1105"
+     },
+     {
+      "item": "Dracula",
+      "count": "1097"
+     },
+     {
+      "item": "Mexico",
+      "count": "1096"
+     },
+     {
+      "item": "Madame Bovary",
+      "count": "1062"
+     },
+     {
+      "item": "Persuasion",
+      "count": "1042"
+     },
+     {
+      "item": "David Copperfield",
+      "count": "1021"
+     },
+     {
+      "item": "16 most requested songs",
+      "count": "997"
+     },
+     {
+      "item": "Frankenstein",
+      "count": "973"
+     },
+     {
+      "item": "Hamlet",
+      "count": "970"
+     }
+    ],
+    "smallest": "÷",
+    "count": "51804190",
+    "cardinality": "51804190"
+   },
+   "format": {}
+  },
+  {
+   "id": 561321097,
+   "name": "ISBN",
+   "dataTypeName": "text",
+   "description": "A comma separated list of ISBNs associated with the item record for the checkout.",
+   "fieldName": "isbn",
+   "position": 8,
+   "renderTypeName": "text",
+   "tableColumnId": 142440849,
+   "cachedContents": {
+    "non_null": "10848992",
+    "largest": " 9798889661023",
+    "null": "40955198",
+    "top": [
+     {
+      "item": "NA",
+      "count": "2830"
+     },
+     {
+      "item": "1631212583, 9781631212581",
+      "count": "458"
+     },
+     {
+      "item": "0780698541, 9780780698543",
+      "count": "206"
+     },
+     {
+      "item": "1569388490, 9781569388495",
+      "count": "168"
+     },
+     {
+      "item": "1531711995, 9781531711993",
+      "count": "147"
+     },
+     {
+      "item": "1419823191, 9781419823190",
+      "count": "140"
+     },
+     {
+      "item": "1569387648",
+      "count": "131"
+     },
+     {
+      "item": "188440961X, 9781884409615",
+      "count": "126"
+     },
+     {
+      "item": "0793695295, 9780793695294",
+      "count": "122"
+     },
+     {
+      "item": "1734386126, 9781734386127",
+      "count": "119"
+     },
+     {
+      "item": "0714871419, 9780714871417",
+      "count": "116"
+     },
+     {
+      "item": "9780786968169",
+      "count": "107"
+     },
+     {
+      "item": "9780553545890",
+      "count": "104"
+     },
+     {
+      "item": "9780739353448",
+      "count": "103"
+     },
+     {
+      "item": "9781402224065",
+      "count": "103"
+     },
+     {
+      "item": "9781532398094",
+      "count": "100"
+     },
+     {
+      "item": "9781937248208",
+      "count": "100"
+     },
+     {
+      "item": "0380709597, 0688220150, 9780380709595, 9780688220150",
+      "count": "98"
+     },
+     {
+      "item": "1604658029, 9781604658026",
+      "count": "97"
+     },
+     {
+      "item": "9780553397277",
+      "count": "97"
+     }
+    ],
+    "smallest": "0001714538, 0394871804, 0394971809, 0593814401, 9780001714533, 9780394871806, 9780394971803, 9780593814406, 9780593814413",
+    "count": "51804190",
+    "cardinality": "51804190"
+   },
+   "format": {}
+  },
+  {
+   "id": 561321093,
+   "name": "Creator",
+   "dataTypeName": "text",
+   "description": "The author or entity responsible for authoring the item.",
+   "fieldName": "creator",
+   "position": 9,
+   "renderTypeName": "text",
+   "tableColumnId": 43199923,
+   "width": 100,
+   "cachedContents": {
+    "non_null": "38350328",
+    "largest": "龚文",
+    "null": "13453862",
+    "top": [
+     {
+      "item": "James Patterson",
+      "count": "64113"
+     },
+     {
+      "item": "Patterson, James, 1947-",
+      "count": "38681"
+     },
+     {
+      "item": "Agatha Christie",
+      "count": "37686"
+     },
+     {
+      "item": "Nora Roberts",
+      "count": "31220"
+     },
+     {
+      "item": "Rylant, Cynthia",
+      "count": "28224"
+     },
+     {
+      "item": "Stephen King",
+      "count": "27341"
+     },
+     {
+      "item": "Mary Pope Osborne",
+      "count": "25490"
+     },
+     {
+      "item": "Osborne, Mary Pope",
+      "count": "24361"
+     },
+     {
+      "item": "Erin Hunter",
+      "count": "23149"
+     },
+     {
+      "item": "M. C. Beaton",
+      "count": "22130"
+     },
+     {
+      "item": "Christie, Agatha, 1890-1976",
+      "count": "22008"
+     },
+     {
+      "item": "Meadows, Daisy",
+      "count": "21972"
+     },
+     {
+      "item": "Gertrude Chandler Warner",
+      "count": "21485"
+     },
+     {
+      "item": "J. A. Jance",
+      "count": "20847"
+     },
+     {
+      "item": "Stilton, Geronimo",
+      "count": "20499"
+     },
+     {
+      "item": "Robert B. Parker",
+      "count": "20195"
+     },
+     {
+      "item": "Geronimo Stilton",
+      "count": "20186"
+     },
+     {
+      "item": "Louis L'Amour",
+      "count": "20149"
+     },
+     {
+      "item": "Debbie Macomber",
+      "count": "19941"
+     },
+     {
+      "item": "Seuss, Dr.",
+      "count": "19834"
+     }
+    ],
+    "smallest": "??? ???????",
+    "count": "51804190",
+    "cardinality": "51804190"
+   },
+   "format": {}
+  },
+  {
+   "id": 561321094,
+   "name": "Subjects",
+   "dataTypeName": "text",
+   "description": "The subject of the item as it appears in the catalog",
+   "fieldName": "subjects",
+   "position": 10,
+   "renderTypeName": "text",
+   "tableColumnId": 43199965,
+   "width": 100,
+   "cachedContents": {
+    "non_null": "49971476",
+    "largest": "Z topek Emil 1922, Track and field athletes Czechoslovakia Biography",
+    "null": "1832714",
+    "top": [
+     {
+      "item": "Fiction, Literature",
+      "count": "787191"
+     },
+     {
+      "item": "Fiction, Mystery",
+      "count": "684679"
+     },
+     {
+      "item": "Juvenile Fiction, Juvenile Literature",
+      "count": "415703"
+     },
+     {
+      "item": "Fiction, Romance",
+      "count": "300510"
+     },
+     {
+      "item": "Fiction, Mystery, Suspense, Thriller",
+      "count": "249737"
+     },
+     {
+      "item": "Fantasy, Fiction",
+      "count": "225613"
+     },
+     {
+      "item": "Cooking & Food, Nonfiction",
+      "count": "223905"
+     },
+     {
+      "item": "Rock music 2001 2010",
+      "count": "211083"
+     },
+     {
+      "item": "Fiction, Science Fiction",
+      "count": "208689"
+     },
+     {
+      "item": "Fiction, Thriller",
+      "count": "205313"
+     },
+     {
+      "item": "Fiction, Historical Fiction, Romance",
+      "count": "202034"
+     },
+     {
+      "item": "Fiction, Literature, Romance",
+      "count": "179296"
+     },
+     {
+      "item": "Fantasy, Fiction, Romance",
+      "count": "176225"
+     },
+     {
+      "item": "Biography & Autobiography, Nonfiction",
+      "count": "170612"
+     },
+     {
+      "item": "History, Nonfiction",
+      "count": "166901"
+     },
+     {
+      "item": "Fiction, Suspense, Thriller",
+      "count": "159016"
+     },
+     {
+      "item": "Business, Nonfiction",
+      "count": "148913"
+     },
+     {
+      "item": "Fiction, Mystery, Thriller",
+      "count": "135725"
+     },
+     {
+      "item": "Fiction, Literature, Historical Fiction",
+      "count": "122681"
+     },
+     {
+      "item": "Classic Literature, Fiction",
+      "count": "116079"
+     }
+    ],
+    "smallest": "101 dalmatians Motion picture Juvenile fiction, Dalmatian dog Juvenile fiction, Dogs Juvenile fiction, Movie novels",
+    "count": "51804190",
+    "cardinality": "51804190"
+   },
+   "format": {}
+  },
+  {
+   "id": 561321095,
+   "name": "Publisher",
+   "dataTypeName": "text",
+   "description": "The publisher of the title",
+   "fieldName": "publisher",
+   "position": 11,
+   "renderTypeName": "text",
+   "tableColumnId": 43377269,
+   "width": 100,
+   "cachedContents": {
+    "non_null": "42271857",
+    "largest": "麥田",
+    "null": "9532333",
+    "top": [
+     {
+      "item": "Random House, Inc.",
+      "count": "1739246"
+     },
+     {
+      "item": "HarperCollins Publishers Inc.",
+      "count": "1357092"
+     },
+     {
+      "item": "Penguin Group (USA), Inc.",
+      "count": "1300864"
+     },
+     {
+      "item": "Books on Tape",
+      "count": "1125572"
+     },
+     {
+      "item": "Blackstone Audio, Inc.",
+      "count": "665514"
+     },
+     {
+      "item": "Macmillan Publishers",
+      "count": "532655"
+     },
+     {
+      "item": "Hachette Digital, Inc.",
+      "count": "523106"
+     },
+     {
+      "item": "Simon & Schuster, Inc.",
+      "count": "483516"
+     },
+     {
+      "item": "Tantor Media, Inc",
+      "count": "395281"
+     },
+     {
+      "item": "Random House,",
+      "count": "309721"
+     },
+     {
+      "item": "Macmillan Audio",
+      "count": "284032"
+     },
+     {
+      "item": "HarperCollins",
+      "count": "269405"
+     },
+     {
+      "item": "Lightning Source Inc",
+      "count": "232498"
+     },
+     {
+      "item": "Thorndike Press,",
+      "count": "232141"
+     },
+     {
+      "item": "Harlequin Enterprises, Ltd.",
+      "count": "209054"
+     },
+     {
+      "item": "Hachette Audio",
+      "count": "207089"
+     },
+     {
+      "item": "Open Road Integrated Media",
+      "count": "204798"
+     },
+     {
+      "item": "Candlewick Press,",
+      "count": "204061"
+     },
+     {
+      "item": "Alfred A. Knopf,",
+      "count": "174560"
+     },
+     {
+      "item": "Viking,",
+      "count": "169598"
+     }
+    ],
+    "smallest": ",",
+    "count": "51804190",
+    "cardinality": "51804190"
+   },
+   "format": {
+    "displayStyle": "plain",
+    "align": "left"
+   }
+  },
+  {
+   "id": 561321096,
+   "name": "PublicationYear",
+   "dataTypeName": "text",
+   "description": "The year from the catalog record in which the item was published, printed, or copyrighted.  ",
+   "fieldName": "publicationyear",
+   "position": 12,
+   "renderTypeName": "text",
+   "tableColumnId": 43377270,
+   "width": 100,
+   "cachedContents": {
+    "non_null": "41950497",
+    "largest": "Yūliyū (Tamūz) 2023.",
+    "null": "9853693",
+    "top": [
+     {
+      "item": "2013",
+      "count": "1492149"
+     },
+     {
+      "item": "2011",
+      "count": "1285851"
+     },
+     {
+      "item": "2014",
+      "count": "1093523"
+     },
+     {
+      "item": "2012",
+      "count": "974678"
+     },
+     {
+      "item": "2015",
+      "count": "917752"
+     },
+     {
+      "item": "2010",
+      "count": "882927"
+     },
+     {
+      "item": "2017",
+      "count": "831664"
+     },
+     {
+      "item": "2020",
+      "count": "791091"
+     },
+     {
+      "item": "2009",
+      "count": "752940"
+     },
+     {
+      "item": "2016",
+      "count": "734216"
+     },
+     {
+      "item": "2021",
+      "count": "710136"
+     },
+     {
+      "item": "2018",
+      "count": "653525"
+     },
+     {
+      "item": "2022",
+      "count": "640931"
+     },
+     {
+      "item": "2010.",
+      "count": "639759"
+     },
+     {
+      "item": "2011.",
+      "count": "631199"
+     },
+     {
+      "item": "2019",
+      "count": "599397"
+     },
+     {
+      "item": "2008.",
+      "count": "596325"
+     },
+     {
+      "item": "[2015]",
+      "count": "591461"
+     },
+     {
+      "item": "2012.",
+      "count": "586872"
+     },
+     {
+      "item": "2008",
+      "count": "576932"
+     }
+    ],
+    "smallest": "©",
+    "count": "51804190",
+    "cardinality": "51804190"
+   },
+   "format": {
+    "displayStyle": "plain",
+    "align": "left"
+   }
+  }
+ ],
+ "grants": [
+  {
+   "inherited": false,
+   "type": "viewer",
+   "flags": [
+    "public"
+   ]
+  }
+ ],
+ "license": {
+  "name": "Public Domain"
+ },
+ "metadata": {
+  "rdfSubject": "0",
+  "rdfClass": "",
+  "attachments": [
+   {
+    "filename": "Checkouts by Title FAQs.pdf",
+    "assetId": "d37b9edc-c56f-46e4-aaea-cb882230cf3a",
+    "name": "Checkouts by Title FAQs.pdf"
+   }
+  ],
+  "custom_fields": {
+   "Department": {
+    "Department": "Seattle Public Library"
+   },
+   "Common Core": {
+    "Contact Email": "open.data@seattle.gov",
+    "Publisher": "data.seattle.gov"
+   },
+   "Refresh Frequency": {
+    "Frequency": "Monthly"
+   }
+  },
+  "rowLabel": "Checkout Count",
+  "availableDisplayTypes": [
+   "table",
+   "fatrow",
+   "page"
+  ],
+  "renderTypeConfig": {
+   "visible": {
+    "table": true
+   }
+  }
+ },
+ "owner": {
+  "id": "dajh-u3xu",
+  "disabledAt": 1645548689,
+  "displayName": "David Christensen",
+  "screenName": "David Christensen",
+  "type": "interactive",
+  "flags": [
+   "acceptedEula"
+  ]
+ },
+ "query": {},
+ "rights": [
+  "read"
+ ],
+ "tableAuthor": {
+  "id": "dajh-u3xu",
+  "disabledAt": 1645548689,
+  "displayName": "David Christensen",
+  "screenName": "David Christensen",
+  "type": "interactive",
+  "flags": [
+   "acceptedEula"
+  ]
+ },
+ "tags": [
+  "overdrive",
+  "e-book",
+  "circulation",
+  "seattle public library",
+  "checkout",
+  "public library",
+  "lending"
+ ],
+ "flags": [
+  "default",
+  "federated",
+  "internalToPublicFederatedView",
+  "ownerMayBeContacted",
+  "restorable",
+  "restorePossibleForType"
+ ]
+}

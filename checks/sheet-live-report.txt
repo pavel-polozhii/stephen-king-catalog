@@ -1,0 +1,63 @@
+ok   first write: no warnings from the writer ([])
+ok   first write: draft tabs removed ([])
+ok   first write: books size 90x14 = 90x14
+ok   first write: books values equal the table
+ok   first write: adaptations size 94x14 = 94x14
+ok   first write: adaptations values equal the table
+ok   first write: bestseller_weeks size 1000x7 = 1000x7
+ok   first write: bestseller_weeks values equal the table
+ok   first write: interest size 27086x11 = 27086x11
+ok   first write: interest values equal the table
+ok   first write: cleaning_log size 40x4 = 40x4
+ok   first write: cleaning_log values equal the table
+ok   first write: meta size 11x2 = 11x2
+ok   first write: meta values equal the table
+ok   months stay text
+ok   weeks stay text
+ok   yes/no stays text
+ok   repeat write: no warnings from the writer ([])
+ok   repeat write: draft tabs removed ([])
+ok   repeat write: books size 90x14 = 90x14
+ok   repeat write: books values equal the table
+ok   repeat write: adaptations size 94x14 = 94x14
+ok   repeat write: adaptations values equal the table
+ok   repeat write: bestseller_weeks size 1000x7 = 1000x7
+ok   repeat write: bestseller_weeks values equal the table
+ok   repeat write: interest size 27086x11 = 27086x11
+ok   repeat write: interest values equal the table
+ok   repeat write: cleaning_log size 40x4 = 40x4
+ok   repeat write: cleaning_log values equal the table
+ok   repeat write: meta size 11x2 = 11x2
+ok   repeat write: meta values equal the table
+ok   shorter write: no warnings from the writer ([])
+ok   shorter write: draft tabs removed ([])
+ok   shorter interest: books size 90x14 = 90x14
+ok   shorter interest: books values equal the table
+ok   shorter interest: adaptations size 94x14 = 94x14
+ok   shorter interest: adaptations values equal the table
+ok   shorter interest: bestseller_weeks size 1000x7 = 1000x7
+ok   shorter interest: bestseller_weeks values equal the table
+ok   shorter interest: interest size 101x11 = 101x11
+ok   shorter interest: interest values equal the table
+ok   shorter interest: cleaning_log size 40x4 = 40x4
+ok   shorter interest: cleaning_log values equal the table
+ok   shorter interest: meta size 11x2 = 11x2
+ok   shorter interest: meta values equal the table
+ok   a write failing midway raised WriteError
+ok   after the failed write the working tabs are unchanged
+ok   restore: no warnings from the writer ([])
+ok   restore: draft tabs removed ([])
+ok   restore: books size 90x14 = 90x14
+ok   restore: books values equal the table
+ok   restore: adaptations size 94x14 = 94x14
+ok   restore: adaptations values equal the table
+ok   restore: bestseller_weeks size 1000x7 = 1000x7
+ok   restore: bestseller_weeks values equal the table
+ok   restore: interest size 27086x11 = 27086x11
+ok   restore: interest values equal the table
+ok   restore: cleaning_log size 40x4 = 40x4
+ok   restore: cleaning_log values equal the table
+ok   restore: meta size 11x2 = 11x2
+ok   restore: meta values equal the table
+
+GREEN: 0 failures

@@ -1,0 +1,94 @@
+wikidata_id,title,year,kind,director,rt_score_n,metacritic_n,book_id,book_title,source_title,via_collection,relation,foreign_remake,enwiki
+Q162672,Carrie,1976,film,Brian De Palma,94,86,Q623394,Carrie,Carrie,no,adaptation,no,Carrie (1976 film)
+Q909149,Salem's Lot,1979,miniseries,Tobe Hooper,88,,Q753290,'Salem's Lot,'Salem's Lot,no,adaptation,no,Salem's Lot (1979 miniseries)
+Q186341,The Shining,1980,film,Stanley Kubrick,84,68,Q470937,The Shining,The Shining,no,adaptation,no,The Shining (film)
+Q744102,Creepshow,1982,film,George A. Romero,74,59,,story / not among books,The Crate,no,adaptation,no,Creepshow
+Q753449,Christine,1983,film,John Carpenter,72,57,Q250123,Christine,Christine,no,adaptation,no,Christine (1983 film)
+Q829996,Cujo,1983,film,Lewis Teague,62,57,Q835739,Cujo,Cujo,no,adaptation,no,Cujo (film)
+Q466792,The Dead Zone,1983,film,David Cronenberg,89,69,Q466790,The Dead Zone,The Dead Zone,no,adaptation,no,The Dead Zone (film)
+Q467953,Children of the Corn,1984,film,Fritz Kiersch,38,45,Q262540,Night Shift,Children of the Corn,yes,adaptation,no,Children of the Corn (1984 film)
+Q848503,Firestarter,1984,film,Mark L. Lester,40,50,Q828031,Firestarter,Firestarter,no,adaptation,no,Firestarter (1984 film)
+Q1071567,Cat's Eye,1985,film,Lewis Teague,68,70,Q262540,Night Shift,"Quitters, Inc.",yes,adaptation,no,Cat's Eye (1985 film)
+Q1198033,Silver Bullet,1985,film,Dan Attias,41,26,Q953044,Cycle of the Werewolf,Cycle of the Werewolf,no,adaptation,no,Silver Bullet (film)
+Q46637,Maximum Overdrive,1986,film,Stephen King,14,24,Q262540,Night Shift,Trucks,yes,adaptation,no,Maximum Overdrive
+Q494722,Stand by Me,1986,film,Rob Reiner,88,75,Q471024,Different Seasons,The Body,yes,adaptation,no,Stand by Me (film)
+Q1139518,Creepshow 2,1987,film,Michael Gornick,29,39,Q874295,Skeleton Crew,The Raft,yes,adaptation,no,Creepshow 2
+Q1058512,The Running Man,1987,film,Paul Michael Glaser,59,45,Q25551,The Running Man,The Running Man,no,adaptation,no,The Running Man (1987 film)
+Q908213,Pet Sematary,1989,film,Mary Lambert,51,38,Q742226,Pet Sematary,Pet Sematary,no,adaptation,no,Pet Sematary (1989 film)
+Q944115,Graveyard Shift,1990,film,Ralph S. Singleton,0,28,Q262540,Night Shift,Graveyard Shift,yes,adaptation,no,Graveyard Shift (1990 film)
+Q1131225,It,1990,miniseries,Tommy Lee Wallace,68,79,Q602288,It,It,no,adaptation,no,It (miniseries)
+Q725552,Misery,1990,film,Rob Reiner,90,75,Q596874,Misery,Misery,no,adaptation,no,Misery (film)
+Q387603,Tales from the Darkside: The Movie,1990,film,John Harrison,46,54,,story / not among books,The Cat from Hell,no,adaptation,no,Tales from the Darkside: The Movie
+Q303539,Sometimes They Come Back,1991,tv film,Tom McLoughlin,67,,Q262540,Night Shift,Sometimes They Come Back,yes,adaptation,no,Sometimes They Come Back (film)
+Q1196384,The Lawnmower Man,1992,film,Brett Leonard,35,42,Q262540,Night Shift,The Lawnmower Man,yes,adaptation,no,The Lawnmower Man (film)
+Q1660749,Needful Things,1993,film,Fraser Clarke Heston,33,,Q1411928,Needful Things,Needful Things,no,adaptation,no,Needful Things (film)
+Q940066,The Dark Half,1993,film,George A. Romero,58,53,Q845944,The Dark Half,The Dark Half,no,adaptation,no,The Dark Half (film)
+Q1779032,The Tommyknockers,1993,miniseries,John Power,,,Q471142,The Tommyknockers,The Tommyknockers,no,adaptation,no,The Tommyknockers (miniseries)
+Q172241,The Shawshank Redemption,1994,film,Frank Darabont,89,82,Q471024,Different Seasons,Rita Hayworth and Shawshank Redemption,yes,adaptation,no,The Shawshank Redemption
+Q1752538,The Stand,1994,miniseries,Mick Garris,,,Q149552,The Stand,The Stand,no,adaptation,no,The Stand (1994 miniseries)
+Q1236347,Dolores Claiborne,1995,film,Taylor Hackford,84,62,Q846175,Dolores Claiborne,Dolores Claiborne,no,adaptation,no,Dolores Claiborne (film)
+Q625770,The Langoliers,1995,miniseries,Tom Holland,48,,Q2344221,Four Past Midnight,The Langoliers,yes,adaptation,no,The Langoliers (miniseries)
+Q1660446,The Mangler,1995,film,Tobe Hooper,27,8,Q262540,Night Shift,The Mangler,yes,adaptation,no,The Mangler (film)
+Q338012,Children of the Corn IV: The Gathering,1996,film,Greg Spence,,,Q262540,Night Shift,Children of the Corn,yes,sequel,no,Children of the Corn IV: The Gathering
+Q1637939,Thinner,1996,film,Tom Holland,19,33,Q253925,Thinner,Thinner,no,adaptation,no,Thinner (film)
+Q1536734,Quicksilver Highway,1997,tv film,Mick Garris,,,Q1073160,Nightmares & Dreamscapes,Chattery Teeth,yes,adaptation,no,Quicksilver Highway
+Q2060440,The Night Flier,1997,film,Mark Pavia,33,36,Q1073160,Nightmares & Dreamscapes,The Night Flier,yes,adaptation,no,The Night Flier (film)
+Q1811161,The Shining,1997,miniseries,Mick Garris,,,Q470937,The Shining,The Shining,no,remake,no,The Shining (miniseries)
+Q2082466,Trucks,1997,tv film,Chris Thomson,,,Q262540,Night Shift,Trucks,yes,remake,no,Trucks (film)
+Q570004,Apt Pupil,1998,film,Bryan Singer,53,51,Q471024,Different Seasons,Apt Pupil,yes,adaptation,no,Apt Pupil (film)
+Q17137755,Woh,1998,series,,,,Q602288,It,It,no,remake,yes,Woh
+Q208263,The Green Mile,1999,film,Frank Darabont,78,61,Q466288,The Green Mile,The Green Mile,no,adaptation,no,The Green Mile (film)
+Q532461,The Rage: Carrie 2,1999,film,Katt Shea,23,42,Q623394,Carrie,Carrie,no,sequel,no,The Rage: Carrie 2
+Q780434,Hearts in Atlantis,2001,film,Scott Hicks,49,55,Q756675,Hearts in Atlantis,Low Men in Yellow Coats,yes,adaptation,no,Hearts in Atlantis (film)
+Q1045023,Carrie,2002,tv film,David Carson,20,,Q623394,Carrie,Carrie,no,remake,no,Carrie (2002 film)
+Q1180873,The Dead Zone,2002,series,,,,Q466790,The Dead Zone,The Dead Zone,no,remake,no,The Dead Zone (TV series)
+Q1256231,Dreamcatcher,2003,film,Lawrence Kasdan,28,35,Q569790,Dreamcatcher,Dreamcatcher,no,adaptation,no,Dreamcatcher (2003 film)
+Q6308185,Julie Ganapathi,2003,film,Balu Mahendra,,,Q596874,Misery,Misery,no,remake,yes,Julie Ganapathi
+Q2151916,Riding the Bullet,2004,film,Mick Garris,23,,Q438298,Riding the Bullet,Riding the Bullet,no,adaptation,no,Riding the Bullet (film)
+Q727223,Salem's Lot,2004,miniseries,Mikael Salomon,50,,Q753290,'Salem's Lot,'Salem's Lot,no,remake,no,Salem's Lot (2004 miniseries)
+Q472165,Secret Window,2004,film,David Koepp,46,46,Q2344221,Four Past Midnight,"Secret Window, Secret Garden",yes,adaptation,no,Secret Window
+Q3283155,The Mangler Reborn,2005,film,"Erik Gardner, Matt Cunningham",,,Q262540,Night Shift,The Mangler,yes,sequel,no,The Mangler Reborn
+Q1989813,Nightmares & Dreamscapes: From the Stories of Stephen King,2006,miniseries,Rob Bowman,,,Q1073160,Nightmares & Dreamscapes,Nightmares & Dreamscapes,no,adaptation,no,Nightmares & Dreamscapes: From the Stories of Stephen King
+Q785379,Stephen King's Desperation,2006,tv film,Mick Garris,,,Q913576,Desperation,Desperation,no,adaptation,no,Stephen King's Desperation
+Q203560,1408,2007,film,Mikael Håfström,80,64,Q684614,Everything's Eventual,1408,yes,adaptation,no,1408 (film)
+Q3877535,No Smoking,2007,film,Anurag Kashyap,46,,Q262540,Night Shift,"Quitters, Inc.",yes,remake,yes,No Smoking (2007 film)
+Q695209,The Mist,2007,film,Frank Darabont,73,58,Q874295,Skeleton Crew,The Mist,yes,adaptation,no,The Mist (film)
+Q2555347,Children of the Corn,2009,tv film,Donald P. Borchers,0,,Q262540,Night Shift,Children of the Corn,yes,remake,no,Children of the Corn (2009 film)
+Q907787,Dolan's Cadillac,2009,film,Jeffrey Beesley,,,Q1073160,Nightmares & Dreamscapes,Dolan's Cadillac,yes,adaptation,no,Dolan's Cadillac (film)
+Q120900642,Everything's Eventual,2009,film,J.P. Scott,,,Q684614,Everything's Eventual,Everything's Eventual,yes,adaptation,no,
+Q864422,Haven,2010,series,,,,Q464557,The Colorado Kid,The Colorado Kid,no,adaptation,no,Haven (TV series)
+Q2118561,Bag of Bones,2011,miniseries,Mick Garris,,,Q302960,Bag of Bones,Bag of Bones,no,adaptation,no,Bag of Bones (miniseries)
+Q45384,Carrie,2013,film,Kimberly Peirce,51,53,Q623394,Carrie,Carrie,no,remake,no,Carrie (2013 film)
+Q2947967,Under the Dome,2013,series,"P. J. Pesce, Olatunde Osunsanmi, David Barrett, Lee Rose, Paul A. Edwards, Dennie Gordon, Holly Dale, Sergio Mimica-Gezzan, Sam Hill, Kari Skogland, Ernest Dickerson, Niels Arden Oplev, Eriq La Salle, Roxann Dawson, Jack Bender, Peter Weller",,,Q435722,Under the Dome,Under the Dome,no,adaptation,no,Under the Dome (TV series)
+Q18150326,A Good Marriage,2014,film,Peter Askin,32,43,Q244884,"Full Dark, No Stars",A Good Marriage,yes,adaptation,no,A Good Marriage (film)
+Q18204572,Big Driver,2014,tv film,Mikael Salomon,50,,Q244884,"Full Dark, No Stars",Big Driver,yes,adaptation,no,Big Driver (film)
+Q16664100,Mercy,2014,film,Peter Cornwell,,,Q874295,Skeleton Crew,Gramma,yes,adaptation,no,Mercy (2014 film)
+Q17050502,Cell,2015,film,Kip Williams,11,38,Q469889,Cell,Cell,no,adaptation,no,Cell (film)
+Q21528692,11.22.63,2016,miniseries,Kevin Macdonald,,,Q723020,11/22/63,11/22/63,no,adaptation,no,11.22.63
+Q41156544,1922,2017,film,Zak Hilditch,91,70,Q244884,"Full Dark, No Stars",1922,yes,adaptation,no,1922 (2017 film)
+Q27940451,Gerald's Game,2017,film,Mike Flanagan,91,77,Q629445,Gerald's Game,Gerald's Game,no,adaptation,no,Gerald's Game (film)
+Q25136484,It,2017,film,Andy Muschietti,85,69,Q602288,It,It,no,remake,no,It (2017 film)
+Q29021219,Mr. Mercedes,2017,series,,,,Q15222347,Mr. Mercedes,Mr. Mercedes,no,adaptation,no,Mr. Mercedes (TV series)
+Q21647114,The Dark Tower,2017,film,Nikolaj Arcel,16,34,Q280898,The Dark Tower,The Dark Tower,no,adaptation,no,The Dark Tower (2017 film)
+Q29479900,The Mist,2017,series,,,,Q874295,Skeleton Crew,The Mist,yes,remake,no,The Mist (TV series)
+Q56881169,Doctor Sleep,2019,film,Mike Flanagan,78,59,Q3657739,Doctor Sleep,Doctor Sleep,no,adaptation,no,Doctor Sleep (2019 film)
+Q56241212,In the Tall Grass,2019,film,Vincenzo Natali,35,46,,story / not among books,In the Tall Grass,no,adaptation,no,In the Tall Grass (film)
+Q42726338,It: Chapter Two,2019,film,Andy Muschietti,62,58,Q602288,It,It,no,adaptation,no,It Chapter Two
+Q55102449,Pet Sematary,2019,film,"Dennis Widmyer, Kevin Kölsch",57,57,Q742226,Pet Sematary,Pet Sematary,no,remake,no,Pet Sematary (2019 film)
+Q102282310,Children of the Corn,2020,film,Kurt Wimmer,,,Q262540,Night Shift,Children of the Corn,yes,remake,no,Children of the Corn (2020 film)
+Q59622879,The Outsider,2020,miniseries,Jason Bateman,,,Q48816660,The Outsider,The Outsider,no,adaptation,no,The Outsider (miniseries)
+Q61774261,The Stand,2020,miniseries,Josh Boone,,,Q149552,The Stand,The Stand,no,remake,no,The Stand (2020 miniseries)
+Q106040614,Chapelwaite,2021,series,,,,Q262540,Night Shift,Jerusalem's Lot,yes,adaptation,no,Chapelwaite
+Q63079428,Lisey's Story,2021,miniseries,Pablo Larraín,,,Q957123,Lisey's Story,Lisey's Story,no,adaptation,no,Lisey's Story (miniseries)
+Q61883109,Firestarter,2022,film,Keith Thomas,10,32,Q828031,Firestarter,Firestarter,no,remake,no,Firestarter (2022 film)
+Q111594409,Mr. Harrigan's Phone,2022,film,John Lee Hancock,44,55,Q96381934,If It Bleeds,Mr. Harrigan's Phone,yes,adaptation,no,Mr. Harrigan's Phone
+Q120733524,Pet Sematary: Bloodlines,2023,film,Lindsey Anderson Beer,22,31,Q742226,Pet Sematary,Pet Sematary,no,prequel,no,Pet Sematary: Bloodlines
+Q111530175,The Boogeyman,2023,film,Rob Savage,60,55,Q262540,Night Shift,The Boogeyman,yes,adaptation,no,The Boogeyman (2023 film)
+Q108552200,Salem's Lot,2024,film,Gary Dauberman,46,47,Q753290,'Salem's Lot,'Salem's Lot,no,remake,no,'Salem's Lot (film)
+Q123169098,The Life of Chuck,2024,film,Mike Flanagan,80,67,Q96381934,If It Bleeds,The Life of Chuck,yes,adaptation,no,The Life of Chuck
+Q112845107,It: Welcome to Derry,2025,series,David Hayter,,,Q602288,It,It,no,prequel,no,It – Welcome to Derry
+Q131424584,The Institute,2025,series,"Brad Turner, Jeff Renfroe, Jack Bender",,,Q65926496,The Institute,The Institute,no,adaptation,no,The Institute (TV series)
+Q126511469,The Long Walk,2025,film,Francis Lawrence,88,71,Q384160,The Long Walk,The Long Walk,no,adaptation,no,The Long Walk (2025 film)
+Q124841936,The Monkey,2025,film,Oz Perkins,77,62,Q874295,Skeleton Crew,The Monkey,yes,adaptation,no,The Monkey (film)
+Q125449414,The Running Man,2025,film,Edgar Wright,63,56,Q25551,The Running Man,The Running Man,no,remake,no,The Running Man (2025 film)
+Q133852728,Carrie,2026,series,Mike Flanagan,,,Q623394,Carrie,Carrie,no,remake,no,Carrie (TV series)

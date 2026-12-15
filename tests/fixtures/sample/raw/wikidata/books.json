@@ -1,0 +1,1773 @@
+{
+ "head": {
+  "vars": [
+   "work",
+   "workLabel",
+   "kinds",
+   "forms",
+   "firstDate",
+   "authors",
+   "creditedAs",
+   "enwiki"
+  ]
+ },
+ "results": {
+  "bindings": [
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q968314"
+    },
+    "workLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Rita Hayworth and Shawshank Redemption"
+    },
+    "kinds": {
+     "type": "literal",
+     "value": "literary work"
+    },
+    "forms": {
+     "type": "literal",
+     "value": "novel|novella"
+    },
+    "firstDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1982-08-01T00:00:00Z"
+    },
+    "authors": {
+     "type": "literal",
+     "value": "Stephen King"
+    },
+    "creditedAs": {
+     "type": "literal",
+     "value": ""
+    },
+    "enwiki": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Rita Hayworth and Shawshank Redemption"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1073160"
+    },
+    "workLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Nightmares & Dreamscapes"
+    },
+    "kinds": {
+     "type": "literal",
+     "value": "literary work"
+    },
+    "forms": {
+     "type": "literal",
+     "value": "short story collection"
+    },
+    "firstDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1993-09-29T00:00:00Z"
+    },
+    "authors": {
+     "type": "literal",
+     "value": "Stephen King"
+    },
+    "creditedAs": {
+     "type": "literal",
+     "value": ""
+    },
+    "enwiki": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Nightmares & Dreamscapes"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1189602"
+    },
+    "workLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Just After Sunset"
+    },
+    "kinds": {
+     "type": "literal",
+     "value": "literary work"
+    },
+    "forms": {
+     "type": "literal",
+     "value": "short story collection"
+    },
+    "firstDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2008-11-11T00:00:00Z"
+    },
+    "authors": {
+     "type": "literal",
+     "value": "Stephen King"
+    },
+    "creditedAs": {
+     "type": "literal",
+     "value": ""
+    },
+    "enwiki": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Just After Sunset"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1214391"
+    },
+    "workLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "The Body"
+    },
+    "kinds": {
+     "type": "literal",
+     "value": "literary work"
+    },
+    "forms": {
+     "type": "literal",
+     "value": "novella"
+    },
+    "firstDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1982-01-01T00:00:00Z"
+    },
+    "authors": {
+     "type": "literal",
+     "value": "Stephen King"
+    },
+    "creditedAs": {
+     "type": "literal",
+     "value": ""
+    },
+    "enwiki": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "The Body (King novella)"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1472204"
+    },
+    "workLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "The Dark Tower VII: The Dark Tower"
+    },
+    "kinds": {
+     "type": "literal",
+     "value": "literary work"
+    },
+    "forms": {
+     "type": "literal",
+     "value": "novel"
+    },
+    "firstDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2004-09-21T00:00:00Z"
+    },
+    "authors": {
+     "type": "literal",
+     "value": "Stephen King"
+    },
+    "creditedAs": {
+     "type": "literal",
+     "value": ""
+    },
+    "enwiki": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "The Dark Tower VII: The Dark Tower"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q2344912"
+    },
+    "workLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "The Mist"
+    },
+    "kinds": {
+     "type": "literal",
+     "value": "literary work"
+    },
+    "forms": {
+     "type": "literal",
+     "value": "novella"
+    },
+    "firstDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1980-08-01T00:00:00Z"
+    },
+    "authors": {
+     "type": "literal",
+     "value": "Stephen King"
+    },
+    "creditedAs": {
+     "type": "literal",
+     "value": ""
+    },
+    "enwiki": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "The Mist (novella)"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q2426764"
+    },
+    "workLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "The Breathing Method"
+    },
+    "kinds": {
+     "type": "literal",
+     "value": "literary work"
+    },
+    "forms": {
+     "type": "literal",
+     "value": "novella"
+    },
+    "firstDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1982-08-01T00:00:00Z"
+    },
+    "authors": {
+     "type": "literal",
+     "value": "Stephen King"
+    },
+    "creditedAs": {
+     "type": "literal",
+     "value": ""
+    },
+    "enwiki": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "The Breathing Method"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q4660459"
+    },
+    "workLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "A Very Tight Place"
+    },
+    "kinds": {
+     "type": "literal",
+     "value": "literary work"
+    },
+    "forms": {
+     "type": "literal",
+     "value": "novella"
+    },
+    "firstDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2008-01-01T00:00:00Z"
+    },
+    "authors": {
+     "type": "literal",
+     "value": "Stephen King"
+    },
+    "creditedAs": {
+     "type": "literal",
+     "value": ""
+    },
+    "enwiki": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "A Very Tight Place"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q253925"
+    },
+    "workLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Thinner"
+    },
+    "kinds": {
+     "type": "literal",
+     "value": "literary work"
+    },
+    "forms": {
+     "type": "literal",
+     "value": "novel"
+    },
+    "firstDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1984-01-01T00:00:00Z"
+    },
+    "authors": {
+     "type": "literal",
+     "value": "Stephen King"
+    },
+    "creditedAs": {
+     "type": "literal",
+     "value": ""
+    },
+    "enwiki": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Thinner (novel)"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q280898"
+    },
+    "workLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "The Dark Tower"
+    },
+    "kinds": {
+     "type": "literal",
+     "value": "novel series"
+    },
+    "forms": {
+     "type": "literal",
+     "value": ""
+    },
+    "firstDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1982-01-01T00:00:00Z"
+    },
+    "authors": {
+     "type": "literal",
+     "value": "Stephen King"
+    },
+    "creditedAs": {
+     "type": "literal",
+     "value": ""
+    },
+    "enwiki": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "The Dark Tower (series)"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q149552"
+    },
+    "workLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "The Stand"
+    },
+    "kinds": {
+     "type": "literal",
+     "value": "literary work"
+    },
+    "forms": {
+     "type": "literal",
+     "value": "novel"
+    },
+    "firstDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1978-09-01T00:00:00Z"
+    },
+    "authors": {
+     "type": "literal",
+     "value": "Stephen King"
+    },
+    "creditedAs": {
+     "type": "literal",
+     "value": ""
+    },
+    "enwiki": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "The Stand"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q8213974"
+    },
+    "workLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Everything's Eventual"
+    },
+    "kinds": {
+     "type": "literal",
+     "value": "literary work"
+    },
+    "forms": {
+     "type": "literal",
+     "value": "novella"
+    },
+    "firstDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1997-10-01T00:00:00Z"
+    },
+    "authors": {
+     "type": "literal",
+     "value": "Stephen King"
+    },
+    "creditedAs": {
+     "type": "literal",
+     "value": ""
+    },
+    "enwiki": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Everything's Eventual (novella)"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q2447051"
+    },
+    "workLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Apt Pupil"
+    },
+    "kinds": {
+     "type": "literal",
+     "value": "literary work"
+    },
+    "forms": {
+     "type": "literal",
+     "value": "novella"
+    },
+    "firstDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1982-08-01T00:00:00Z"
+    },
+    "authors": {
+     "type": "literal",
+     "value": "Stephen King"
+    },
+    "creditedAs": {
+     "type": "literal",
+     "value": ""
+    },
+    "enwiki": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Apt Pupil"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q2447323"
+    },
+    "workLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "The Little Sisters of Eluria"
+    },
+    "kinds": {
+     "type": "literal",
+     "value": "literary work"
+    },
+    "forms": {
+     "type": "literal",
+     "value": "novella"
+    },
+    "firstDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2002-01-01T00:00:00Z"
+    },
+    "authors": {
+     "type": "literal",
+     "value": "Stephen King"
+    },
+    "creditedAs": {
+     "type": "literal",
+     "value": ""
+    },
+    "enwiki": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "The Little Sisters of Eluria"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3219370"
+    },
+    "workLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "The Bachman Books"
+    },
+    "kinds": {
+     "type": "literal",
+     "value": "literary work"
+    },
+    "forms": {
+     "type": "literal",
+     "value": "novel"
+    },
+    "firstDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1985-10-04T00:00:00Z"
+    },
+    "authors": {
+     "type": "literal",
+     "value": "Stephen King"
+    },
+    "creditedAs": {
+     "type": "literal",
+     "value": ""
+    },
+    "enwiki": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "The Bachman Books"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q120998494"
+    },
+    "workLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Holly"
+    },
+    "kinds": {
+     "type": "literal",
+     "value": "literary work"
+    },
+    "forms": {
+     "type": "literal",
+     "value": "novel"
+    },
+    "firstDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2023-09-05T00:00:00Z"
+    },
+    "authors": {
+     "type": "literal",
+     "value": "Stephen King"
+    },
+    "creditedAs": {
+     "type": "literal",
+     "value": ""
+    },
+    "enwiki": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Holly (novel)"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q124333108"
+    },
+    "workLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "You Like It Darker"
+    },
+    "kinds": {
+     "type": "literal",
+     "value": "literary work"
+    },
+    "forms": {
+     "type": "literal",
+     "value": "short story collection|novella collection"
+    },
+    "firstDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2024-05-21T00:00:00Z"
+    },
+    "authors": {
+     "type": "literal",
+     "value": "Stephen King"
+    },
+    "creditedAs": {
+     "type": "literal",
+     "value": ""
+    },
+    "enwiki": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "You Like It Darker"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q126179129"
+    },
+    "workLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Rattlesnakes"
+    },
+    "kinds": {
+     "type": "literal",
+     "value": "literary work"
+    },
+    "forms": {
+     "type": "literal",
+     "value": "novella"
+    },
+    "firstDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2024-05-21T00:00:00Z"
+    },
+    "authors": {
+     "type": "literal",
+     "value": "Stephen King"
+    },
+    "creditedAs": {
+     "type": "literal",
+     "value": ""
+    },
+    "enwiki": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Rattlesnakes (novella)"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q126901502"
+    },
+    "workLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "The Answer Man"
+    },
+    "kinds": {
+     "type": "literal",
+     "value": "literary work"
+    },
+    "forms": {
+     "type": "literal",
+     "value": "novella"
+    },
+    "firstDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2024-05-21T00:00:00Z"
+    },
+    "authors": {
+     "type": "literal",
+     "value": "Stephen King"
+    },
+    "creditedAs": {
+     "type": "literal",
+     "value": ""
+    },
+    "enwiki": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "The Answer Man (novella)"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q127109045"
+    },
+    "workLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Two Talented Bastids"
+    },
+    "kinds": {
+     "type": "literal",
+     "value": "literary work"
+    },
+    "forms": {
+     "type": "literal",
+     "value": "novella"
+    },
+    "authors": {
+     "type": "literal",
+     "value": "Stephen King"
+    },
+    "creditedAs": {
+     "type": "literal",
+     "value": ""
+    },
+    "enwiki": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Two Talented Bastids"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q127220459"
+    },
+    "workLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "The Dreamers"
+    },
+    "kinds": {
+     "type": "literal",
+     "value": "literary work"
+    },
+    "forms": {
+     "type": "literal",
+     "value": "novelette|novella"
+    },
+    "firstDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2024-05-21T00:00:00Z"
+    },
+    "authors": {
+     "type": "literal",
+     "value": "Stephen King"
+    },
+    "creditedAs": {
+     "type": "literal",
+     "value": ""
+    },
+    "enwiki": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "The Dreamers (novella)"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q127604069"
+    },
+    "workLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Danny Coughlin's Bad Dream"
+    },
+    "kinds": {
+     "type": "literal",
+     "value": "written work"
+    },
+    "forms": {
+     "type": "literal",
+     "value": "novel"
+    },
+    "authors": {
+     "type": "literal",
+     "value": "Stephen King"
+    },
+    "creditedAs": {
+     "type": "literal",
+     "value": ""
+    },
+    "enwiki": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Danny Coughlin's Bad Dream"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q131405294"
+    },
+    "workLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Never Flinch"
+    },
+    "kinds": {
+     "type": "literal",
+     "value": "literary work"
+    },
+    "forms": {
+     "type": "literal",
+     "value": "novel"
+    },
+    "firstDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-05-27T00:00:00Z"
+    },
+    "authors": {
+     "type": "literal",
+     "value": "Stephen King"
+    },
+    "creditedAs": {
+     "type": "literal",
+     "value": ""
+    },
+    "enwiki": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Never Flinch"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q874295"
+    },
+    "workLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Skeleton Crew"
+    },
+    "kinds": {
+     "type": "literal",
+     "value": "literary work"
+    },
+    "forms": {
+     "type": "literal",
+     "value": "short story collection"
+    },
+    "firstDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1985-06-21T00:00:00Z"
+    },
+    "authors": {
+     "type": "literal",
+     "value": "Stephen King"
+    },
+    "creditedAs": {
+     "type": "literal",
+     "value": ""
+    },
+    "enwiki": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Skeleton Crew (short story collection)"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q897784"
+    },
+    "workLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "The Plant"
+    },
+    "kinds": {
+     "type": "literal",
+     "value": "unfinished novel|serialized fiction"
+    },
+    "forms": {
+     "type": "literal",
+     "value": ""
+    },
+    "firstDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1982-01-01T00:00:00Z"
+    },
+    "authors": {
+     "type": "literal",
+     "value": "Stephen King"
+    },
+    "creditedAs": {
+     "type": "literal",
+     "value": ""
+    },
+    "enwiki": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "The Plant (novel)"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q835739"
+    },
+    "workLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Cujo"
+    },
+    "kinds": {
+     "type": "literal",
+     "value": "literary work"
+    },
+    "forms": {
+     "type": "literal",
+     "value": "novel"
+    },
+    "firstDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1981-09-08T00:00:00Z"
+    },
+    "authors": {
+     "type": "literal",
+     "value": "Stephen King"
+    },
+    "creditedAs": {
+     "type": "literal",
+     "value": ""
+    },
+    "enwiki": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Cujo"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q753290"
+    },
+    "workLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "'Salem's Lot"
+    },
+    "kinds": {
+     "type": "literal",
+     "value": "literary work"
+    },
+    "forms": {
+     "type": "literal",
+     "value": "novel"
+    },
+    "firstDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1975-10-17T00:00:00Z"
+    },
+    "authors": {
+     "type": "literal",
+     "value": "Stephen King"
+    },
+    "creditedAs": {
+     "type": "literal",
+     "value": ""
+    },
+    "enwiki": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "'Salem's Lot"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q756675"
+    },
+    "workLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Hearts in Atlantis"
+    },
+    "kinds": {
+     "type": "literal",
+     "value": "literary work"
+    },
+    "forms": {
+     "type": "literal",
+     "value": "short story collection|novella collection"
+    },
+    "firstDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1999-09-14T00:00:00Z"
+    },
+    "authors": {
+     "type": "literal",
+     "value": "Stephen King"
+    },
+    "creditedAs": {
+     "type": "literal",
+     "value": ""
+    },
+    "enwiki": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Hearts in Atlantis"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q105473555"
+    },
+    "workLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Billy Summers"
+    },
+    "kinds": {
+     "type": "literal",
+     "value": "literary work"
+    },
+    "forms": {
+     "type": "literal",
+     "value": "novel"
+    },
+    "firstDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2021-08-03T00:00:00Z"
+    },
+    "authors": {
+     "type": "literal",
+     "value": "Stephen King"
+    },
+    "creditedAs": {
+     "type": "literal",
+     "value": ""
+    },
+    "enwiki": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Billy Summers"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q469889"
+    },
+    "workLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Cell"
+    },
+    "kinds": {
+     "type": "literal",
+     "value": "literary work"
+    },
+    "forms": {
+     "type": "literal",
+     "value": "novel"
+    },
+    "firstDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2006-01-24T00:00:00Z"
+    },
+    "authors": {
+     "type": "literal",
+     "value": "Stephen King"
+    },
+    "creditedAs": {
+     "type": "literal",
+     "value": ""
+    },
+    "enwiki": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Cell (novel)"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q471024"
+    },
+    "workLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Different Seasons"
+    },
+    "kinds": {
+     "type": "literal",
+     "value": "literary work"
+    },
+    "forms": {
+     "type": "literal",
+     "value": "novella collection"
+    },
+    "firstDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1982-08-01T00:00:00Z"
+    },
+    "authors": {
+     "type": "literal",
+     "value": "Stephen King"
+    },
+    "creditedAs": {
+     "type": "literal",
+     "value": ""
+    },
+    "enwiki": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Different Seasons"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q602288"
+    },
+    "workLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "It"
+    },
+    "kinds": {
+     "type": "literal",
+     "value": "literary work"
+    },
+    "forms": {
+     "type": "literal",
+     "value": "novel"
+    },
+    "firstDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1986-09-15T00:00:00Z"
+    },
+    "authors": {
+     "type": "literal",
+     "value": "Stephen King"
+    },
+    "creditedAs": {
+     "type": "literal",
+     "value": ""
+    },
+    "enwiki": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "It (novel)"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q623394"
+    },
+    "workLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Carrie"
+    },
+    "kinds": {
+     "type": "literal",
+     "value": "literary work"
+    },
+    "forms": {
+     "type": "literal",
+     "value": "novel"
+    },
+    "firstDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1974-04-05T00:00:00Z"
+    },
+    "authors": {
+     "type": "literal",
+     "value": "Stephen King"
+    },
+    "creditedAs": {
+     "type": "literal",
+     "value": ""
+    },
+    "enwiki": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Carrie (novel)"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q684614"
+    },
+    "workLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Everything's Eventual"
+    },
+    "kinds": {
+     "type": "literal",
+     "value": "literary work"
+    },
+    "forms": {
+     "type": "literal",
+     "value": "short story collection"
+    },
+    "firstDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2002-01-01T00:00:00Z"
+    },
+    "authors": {
+     "type": "literal",
+     "value": "Stephen King"
+    },
+    "creditedAs": {
+     "type": "literal",
+     "value": ""
+    },
+    "enwiki": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Everything's Eventual"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q690533"
+    },
+    "workLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "The Gingerbread Girl"
+    },
+    "kinds": {
+     "type": "literal",
+     "value": "literary work"
+    },
+    "forms": {
+     "type": "literal",
+     "value": "novella"
+    },
+    "firstDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2007-01-01T00:00:00Z"
+    },
+    "authors": {
+     "type": "literal",
+     "value": "Stephen King"
+    },
+    "creditedAs": {
+     "type": "literal",
+     "value": ""
+    },
+    "enwiki": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "The Gingerbread Girl"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q742226"
+    },
+    "workLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Pet Sematary"
+    },
+    "kinds": {
+     "type": "literal",
+     "value": "literary work"
+    },
+    "forms": {
+     "type": "literal",
+     "value": "novel"
+    },
+    "firstDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1983-11-14T00:00:00Z"
+    },
+    "authors": {
+     "type": "literal",
+     "value": "Stephen King"
+    },
+    "creditedAs": {
+     "type": "literal",
+     "value": ""
+    },
+    "enwiki": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Pet Sematary"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q4076712"
+    },
+    "workLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "The Ballad of the Flexible Bullet"
+    },
+    "kinds": {
+     "type": "literal",
+     "value": "literary work"
+    },
+    "forms": {
+     "type": "literal",
+     "value": "novella"
+    },
+    "firstDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1984-06-01T00:00:00Z"
+    },
+    "authors": {
+     "type": "literal",
+     "value": "Stephen King"
+    },
+    "creditedAs": {
+     "type": "literal",
+     "value": ""
+    },
+    "enwiki": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "The Ballad of the Flexible Bullet"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q29344617"
+    },
+    "workLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Gwendy's Button Box"
+    },
+    "kinds": {
+     "type": "literal",
+     "value": "literary work"
+    },
+    "forms": {
+     "type": "literal",
+     "value": "novel|novella"
+    },
+    "firstDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2017-05-16T00:00:00Z"
+    },
+    "authors": {
+     "type": "literal",
+     "value": "Richard Chizmar|Stephen King"
+    },
+    "creditedAs": {
+     "type": "literal",
+     "value": ""
+    },
+    "enwiki": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Gwendy's Button Box"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q30598023"
+    },
+    "workLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Sleeping Beauties"
+    },
+    "kinds": {
+     "type": "literal",
+     "value": "literary work"
+    },
+    "forms": {
+     "type": "literal",
+     "value": "novel"
+    },
+    "firstDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2017-09-26T00:00:00Z"
+    },
+    "authors": {
+     "type": "literal",
+     "value": "Owen King|Stephen King"
+    },
+    "creditedAs": {
+     "type": "literal",
+     "value": ""
+    },
+    "enwiki": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Sleeping Beauties (novel)"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q112072533"
+    },
+    "workLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Fairy Tale"
+    },
+    "kinds": {
+     "type": "literal",
+     "value": "literary work"
+    },
+    "forms": {
+     "type": "literal",
+     "value": "novel"
+    },
+    "firstDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2022-09-06T00:00:00Z"
+    },
+    "authors": {
+     "type": "literal",
+     "value": "Stephen King"
+    },
+    "creditedAs": {
+     "type": "literal",
+     "value": ""
+    },
+    "enwiki": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Fairy Tale (novel)"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q11868310"
+    },
+    "workLabel": {
+     "type": "literal",
+     "value": "Q11868310"
+    },
+    "kinds": {
+     "type": "literal",
+     "value": "literary work"
+    },
+    "forms": {
+     "type": "literal",
+     "value": "short story collection"
+    },
+    "authors": {
+     "type": "literal",
+     "value": "Stephen King"
+    },
+    "creditedAs": {
+     "type": "literal",
+     "value": ""
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q19708189"
+    },
+    "workLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Nightmares and Dreamscapes"
+    },
+    "kinds": {
+     "type": "literal",
+     "value": "literary work"
+    },
+    "forms": {
+     "type": "literal",
+     "value": "short story collection"
+    },
+    "authors": {
+     "type": "literal",
+     "value": "Stephen King"
+    },
+    "creditedAs": {
+     "type": "literal",
+     "value": ""
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q58848026"
+    },
+    "workLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Carrie"
+    },
+    "kinds": {
+     "type": "literal",
+     "value": "original edition"
+    },
+    "forms": {
+     "type": "literal",
+     "value": ""
+    },
+    "firstDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1974-04-05T00:00:00Z"
+    },
+    "authors": {
+     "type": "literal",
+     "value": "Stephen King"
+    },
+    "creditedAs": {
+     "type": "literal",
+     "value": ""
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q64156911"
+    },
+    "workLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Hearts in Atlantis"
+    },
+    "kinds": {
+     "type": "literal",
+     "value": "literary work"
+    },
+    "forms": {
+     "type": "literal",
+     "value": "novella"
+    },
+    "firstDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1999-01-01T00:00:00Z"
+    },
+    "authors": {
+     "type": "literal",
+     "value": "Stephen King"
+    },
+    "creditedAs": {
+     "type": "literal",
+     "value": ""
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q64156913"
+    },
+    "workLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Low Men in Yellow Coats"
+    },
+    "kinds": {
+     "type": "literal",
+     "value": "literary work"
+    },
+    "forms": {
+     "type": "literal",
+     "value": "novella"
+    },
+    "firstDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1999-01-01T00:00:00Z"
+    },
+    "authors": {
+     "type": "literal",
+     "value": "Stephen King"
+    },
+    "creditedAs": {
+     "type": "literal",
+     "value": ""
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q122121855"
+    },
+    "workLabel": {
+     "xml:lang": "mul",
+     "type": "literal",
+     "value": "Carrie"
+    },
+    "kinds": {
+     "type": "literal",
+     "value": "version, edition or translation"
+    },
+    "forms": {
+     "type": "literal",
+     "value": ""
+    },
+    "firstDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2022-01-01T00:00:00Z"
+    },
+    "authors": {
+     "type": "literal",
+     "value": "Stephen King"
+    },
+    "creditedAs": {
+     "type": "literal",
+     "value": ""
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q6951521"
+    },
+    "workLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "N."
+    },
+    "kinds": {
+     "type": "literal",
+     "value": "literary work"
+    },
+    "forms": {
+     "type": "literal",
+     "value": "novella"
+    },
+    "firstDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2008-01-01T00:00:00Z"
+    },
+    "authors": {
+     "type": "literal",
+     "value": "Stephen King"
+    },
+    "creditedAs": {
+     "type": "literal",
+     "value": ""
+    },
+    "enwiki": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "N. (novella)"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q7768408"
+    },
+    "workLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "The Ten O'Clock People"
+    },
+    "kinds": {
+     "type": "literal",
+     "value": "literary work"
+    },
+    "forms": {
+     "type": "literal",
+     "value": "short story|novella"
+    },
+    "firstDate": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1994-09-08T00:00:00Z"
+    },
+    "authors": {
+     "type": "literal",
+     "value": "Stephen King"
+    },
+    "creditedAs": {
+     "type": "literal",
+     "value": ""
+    },
+    "enwiki": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "The Ten O'Clock People"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q900000001"
+    },
+    "workLabel": {
+     "type": "literal",
+     "value": "INVENTED Novel of 2027"
+    },
+    "kinds": {
+     "type": "literal",
+     "value": "literary work"
+    },
+    "forms": {
+     "type": "literal",
+     "value": "novel"
+    },
+    "firstDate": {
+     "type": "literal",
+     "value": "2027-01-01T00:00:00Z"
+    },
+    "authors": {
+     "type": "literal",
+     "value": "Stephen King"
+    },
+    "enwiki": {
+     "type": "literal",
+     "value": "INVENTED Novel (novel)"
+    }
+   }
+  ]
+ }
+}

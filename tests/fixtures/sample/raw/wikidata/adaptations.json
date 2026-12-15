@@ -1,0 +1,904 @@
+{
+ "head": {
+  "vars": [
+   "work",
+   "workLabel",
+   "kinds",
+   "published",
+   "started",
+   "directors",
+   "enwiki"
+  ]
+ },
+ "results": {
+  "bindings": [
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q162672"
+    },
+    "workLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Carrie"
+    },
+    "kinds": {
+     "type": "literal",
+     "value": "film"
+    },
+    "published": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1976-11-03T00:00:00Z"
+    },
+    "directors": {
+     "type": "literal",
+     "value": "Brian De Palma|Brian De Palma"
+    },
+    "enwiki": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Carrie (1976 film)"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q172241"
+    },
+    "workLabel": {
+     "xml:lang": "mul",
+     "type": "literal",
+     "value": "The Shawshank Redemption"
+    },
+    "kinds": {
+     "type": "literal",
+     "value": "film"
+    },
+    "published": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1994-09-10T00:00:00Z"
+    },
+    "directors": {
+     "type": "literal",
+     "value": "Frank Darabont|Frank Darabont"
+    },
+    "enwiki": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "The Shawshank Redemption"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q387603"
+    },
+    "workLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Tales from the Darkside: The Movie"
+    },
+    "kinds": {
+     "type": "literal",
+     "value": "film"
+    },
+    "published": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1990-01-01T00:00:00Z"
+    },
+    "directors": {
+     "type": "literal",
+     "value": "John Harrison"
+    },
+    "enwiki": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Tales from the Darkside: The Movie"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q108552200"
+    },
+    "workLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Salem's Lot"
+    },
+    "kinds": {
+     "type": "literal",
+     "value": "film"
+    },
+    "published": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2024-09-25T00:00:00Z"
+    },
+    "directors": {
+     "type": "literal",
+     "value": "Gary Dauberman"
+    },
+    "enwiki": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "'Salem's Lot (film)"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q45384"
+    },
+    "workLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Carrie"
+    },
+    "kinds": {
+     "type": "literal",
+     "value": "film"
+    },
+    "published": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2013-10-07T00:00:00Z"
+    },
+    "directors": {
+     "type": "literal",
+     "value": "Kimberly Peirce|Kimberly Peirce"
+    },
+    "enwiki": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Carrie (2013 film)"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1045023"
+    },
+    "workLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Carrie"
+    },
+    "kinds": {
+     "type": "literal",
+     "value": "television film"
+    },
+    "published": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2002-01-01T00:00:00Z"
+    },
+    "directors": {
+     "type": "literal",
+     "value": "David Carson"
+    },
+    "enwiki": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Carrie (2002 film)"
+    },
+    "started": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2002-11-04T00:00:00Z"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q908213"
+    },
+    "workLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Pet Sematary"
+    },
+    "kinds": {
+     "type": "literal",
+     "value": "film"
+    },
+    "published": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1989-01-01T00:00:00Z"
+    },
+    "directors": {
+     "type": "literal",
+     "value": "Mary Lambert|Mary Lambert"
+    },
+    "enwiki": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Pet Sematary (1989 film)"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q909149"
+    },
+    "workLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Salem's Lot"
+    },
+    "kinds": {
+     "type": "literal",
+     "value": "miniseries"
+    },
+    "published": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1979-01-01T00:00:00Z"
+    },
+    "directors": {
+     "type": "literal",
+     "value": "Tobe Hooper|Tobe Hooper"
+    },
+    "enwiki": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Salem's Lot (1979 miniseries)"
+    },
+    "started": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1979-11-17T00:00:00Z"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q727223"
+    },
+    "workLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Salem's Lot"
+    },
+    "kinds": {
+     "type": "literal",
+     "value": "miniseries|television series"
+    },
+    "directors": {
+     "type": "literal",
+     "value": "Mikael Salomon|Mikael Salomon"
+    },
+    "enwiki": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Salem's Lot (2004 miniseries)"
+    },
+    "started": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2004-06-20T00:00:00Z"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q744102"
+    },
+    "workLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Creepshow"
+    },
+    "kinds": {
+     "type": "literal",
+     "value": "film"
+    },
+    "published": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1982-01-01T00:00:00Z"
+    },
+    "directors": {
+     "type": "literal",
+     "value": "George A. Romero|George A. Romero"
+    },
+    "enwiki": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Creepshow"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q753449"
+    },
+    "workLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Christine"
+    },
+    "kinds": {
+     "type": "literal",
+     "value": "film"
+    },
+    "published": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1983-12-09T00:00:00Z"
+    },
+    "directors": {
+     "type": "literal",
+     "value": "John Carpenter|John Carpenter"
+    },
+    "enwiki": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Christine (1983 film)"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q829996"
+    },
+    "workLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Cujo"
+    },
+    "kinds": {
+     "type": "literal",
+     "value": "film"
+    },
+    "published": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1983-01-01T00:00:00Z"
+    },
+    "directors": {
+     "type": "literal",
+     "value": "Lewis Teague"
+    },
+    "enwiki": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Cujo (film)"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q494722"
+    },
+    "workLabel": {
+     "xml:lang": "mul",
+     "type": "literal",
+     "value": "Stand by Me"
+    },
+    "kinds": {
+     "type": "literal",
+     "value": "film"
+    },
+    "published": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1986-08-08T00:00:00Z"
+    },
+    "directors": {
+     "type": "literal",
+     "value": "Rob Reiner|Rob Reiner"
+    },
+    "enwiki": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Stand by Me (film)"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q532461"
+    },
+    "workLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "The Rage: Carrie 2"
+    },
+    "kinds": {
+     "type": "literal",
+     "value": "film"
+    },
+    "published": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1999-01-01T00:00:00Z"
+    },
+    "directors": {
+     "type": "literal",
+     "value": "Katt Shea|Katt Shea"
+    },
+    "enwiki": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "The Rage: Carrie 2"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q695209"
+    },
+    "workLabel": {
+     "xml:lang": "mul",
+     "type": "literal",
+     "value": "The Mist"
+    },
+    "kinds": {
+     "type": "literal",
+     "value": "film"
+    },
+    "published": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2007-11-21T00:00:00Z"
+    },
+    "directors": {
+     "type": "literal",
+     "value": "Frank Darabont|Frank Darabont"
+    },
+    "enwiki": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "The Mist (film)"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q112845107"
+    },
+    "workLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "It: Welcome to Derry"
+    },
+    "kinds": {
+     "type": "literal",
+     "value": "television series"
+    },
+    "directors": {
+     "type": "literal",
+     "value": "David Hayter"
+    },
+    "enwiki": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "It – Welcome to Derry"
+    },
+    "started": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-10-26T00:00:00Z"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q120733524"
+    },
+    "workLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Pet Sematary: Bloodlines"
+    },
+    "kinds": {
+     "type": "literal",
+     "value": "film"
+    },
+    "published": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2023-10-06T00:00:00Z"
+    },
+    "directors": {
+     "type": "literal",
+     "value": "Lindsey Anderson Beer"
+    },
+    "enwiki": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Pet Sematary: Bloodlines"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q4179476"
+    },
+    "workLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "The Woman in the Room"
+    },
+    "kinds": {
+     "type": "literal",
+     "value": "film"
+    },
+    "published": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1983-01-01T00:00:00Z"
+    },
+    "directors": {
+     "type": "literal",
+     "value": "Frank Darabont|Frank Darabont"
+    },
+    "enwiki": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "The Woman in the Room (short film)"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q17050502"
+    },
+    "workLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Cell"
+    },
+    "kinds": {
+     "type": "literal",
+     "value": "film"
+    },
+    "published": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2015-01-01T00:00:00Z"
+    },
+    "directors": {
+     "type": "literal",
+     "value": "Kip Williams"
+    },
+    "enwiki": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Cell (film)"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q17137755"
+    },
+    "workLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Woh"
+    },
+    "kinds": {
+     "type": "literal",
+     "value": "television series"
+    },
+    "directors": {
+     "type": "literal",
+     "value": ""
+    },
+    "enwiki": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Woh"
+    },
+    "started": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1998-01-01T00:00:00Z"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q21647114"
+    },
+    "workLabel": {
+     "xml:lang": "mul",
+     "type": "literal",
+     "value": "The Dark Tower"
+    },
+    "kinds": {
+     "type": "literal",
+     "value": "film"
+    },
+    "published": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2017-08-03T00:00:00Z"
+    },
+    "directors": {
+     "type": "literal",
+     "value": "Nikolaj Arcel|Nikolaj Arcel"
+    },
+    "enwiki": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "The Dark Tower (2017 film)"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q25136484"
+    },
+    "workLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "It"
+    },
+    "kinds": {
+     "type": "literal",
+     "value": "film"
+    },
+    "published": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2017-09-07T00:00:00Z"
+    },
+    "directors": {
+     "type": "literal",
+     "value": "Andy Muschietti"
+    },
+    "enwiki": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "It (2017 film)"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1131225"
+    },
+    "workLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "It"
+    },
+    "kinds": {
+     "type": "literal",
+     "value": "miniseries|television film broadcast in two parts"
+    },
+    "published": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1990-11-18T00:00:00Z"
+    },
+    "directors": {
+     "type": "literal",
+     "value": "Tommy Lee Wallace"
+    },
+    "enwiki": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "It (miniseries)"
+    },
+    "started": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1990-11-18T00:00:00Z"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q29479900"
+    },
+    "workLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "The Mist"
+    },
+    "kinds": {
+     "type": "literal",
+     "value": "television series"
+    },
+    "directors": {
+     "type": "literal",
+     "value": ""
+    },
+    "enwiki": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "The Mist (TV series)"
+    },
+    "started": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2017-06-22T00:00:00Z"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q42726338"
+    },
+    "workLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "It: Chapter Two"
+    },
+    "kinds": {
+     "type": "literal",
+     "value": "film"
+    },
+    "published": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2019-09-05T00:00:00Z"
+    },
+    "directors": {
+     "type": "literal",
+     "value": "Andy Muschietti"
+    },
+    "enwiki": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "It Chapter Two"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q55102449"
+    },
+    "workLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Pet Sematary"
+    },
+    "kinds": {
+     "type": "literal",
+     "value": "film"
+    },
+    "published": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2019-01-01T00:00:00Z"
+    },
+    "directors": {
+     "type": "literal",
+     "value": "Dennis Widmyer|Dennis Widmyer|Kevin Kölsch"
+    },
+    "enwiki": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Pet Sematary (2019 film)"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q130220950"
+    },
+    "workLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "The Mist"
+    },
+    "kinds": {
+     "type": "literal",
+     "value": "video game"
+    },
+    "published": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1985-01-01T00:00:00Z"
+    },
+    "directors": {
+     "type": "literal",
+     "value": ""
+    },
+    "enwiki": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "The Mist (video game)"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q133852728"
+    },
+    "workLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Carrie"
+    },
+    "kinds": {
+     "type": "literal",
+     "value": "miniseries"
+    },
+    "directors": {
+     "type": "literal",
+     "value": "Mike Flanagan|Mike Flanagan"
+    },
+    "enwiki": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Carrie (TV series)"
+    },
+    "started": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2026-10-07T00:00:00Z"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q56328014"
+    },
+    "workLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Mr. Mercedes, season 1"
+    },
+    "kinds": {
+     "type": "literal",
+     "value": "television series season"
+    },
+    "directors": {
+     "type": "literal",
+     "value": ""
+    },
+    "started": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2017-08-09T00:00:00Z"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q900000002"
+    },
+    "workLabel": {
+     "type": "literal",
+     "value": "INVENTED Film"
+    },
+    "kinds": {
+     "type": "literal",
+     "value": "film"
+    },
+    "published": {
+     "type": "literal",
+     "value": "2026-12-01T00:00:00Z"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q900000003"
+    },
+    "workLabel": {
+     "type": "literal",
+     "value": "INVENTED Hologram Show"
+    },
+    "kinds": {
+     "type": "literal",
+     "value": "INVENTED hologram show"
+    },
+    "published": {
+     "type": "literal",
+     "value": "2026-12-01T00:00:00Z"
+    }
+   }
+  ]
+ }
+}

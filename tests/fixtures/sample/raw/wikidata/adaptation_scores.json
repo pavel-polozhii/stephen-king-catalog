@@ -1,0 +1,2187 @@
+{
+ "head": {
+  "vars": [
+   "work",
+   "score",
+   "by",
+   "byLabel",
+   "method",
+   "methodLabel",
+   "when"
+  ]
+ },
+ "results": {
+  "bindings": [
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q108552200"
+    },
+    "score": {
+     "type": "literal",
+     "value": "47/100"
+    },
+    "by": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q150248"
+    },
+    "method": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q106515043"
+    },
+    "byLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Metacritic"
+    },
+    "methodLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Metascore"
+    },
+    "when": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-04-11T00:00:00Z"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q108552200"
+    },
+    "score": {
+     "type": "literal",
+     "value": "46%"
+    },
+    "by": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q105584"
+    },
+    "method": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q108403393"
+    },
+    "byLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Rotten Tomatoes"
+    },
+    "methodLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Tomatometer score"
+    },
+    "when": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-04-11T00:00:00Z"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q120733524"
+    },
+    "score": {
+     "type": "literal",
+     "value": "31/100"
+    },
+    "by": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q150248"
+    },
+    "method": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q106515043"
+    },
+    "byLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Metacritic"
+    },
+    "methodLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Metascore"
+    },
+    "when": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2024-04-29T00:00:00Z"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q120733524"
+    },
+    "score": {
+     "type": "literal",
+     "value": "22%"
+    },
+    "by": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q105584"
+    },
+    "method": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q108403393"
+    },
+    "byLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Rotten Tomatoes"
+    },
+    "methodLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Tomatometer score"
+    },
+    "when": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2024-05-15T00:00:00Z"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q45384"
+    },
+    "score": {
+     "type": "literal",
+     "value": "5.5/10"
+    },
+    "by": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q105584"
+    },
+    "method": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q108403540"
+    },
+    "byLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Rotten Tomatoes"
+    },
+    "methodLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Rotten Tomatoes average of rated reviews"
+    },
+    "when": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2021-10-10T00:00:00Z"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q45384"
+    },
+    "score": {
+     "type": "literal",
+     "value": "51%"
+    },
+    "by": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q105584"
+    },
+    "method": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q108403393"
+    },
+    "byLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Rotten Tomatoes"
+    },
+    "methodLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Tomatometer score"
+    },
+    "when": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-19T00:00:00Z"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q55102449"
+    },
+    "score": {
+     "type": "literal",
+     "value": "5.9/10"
+    },
+    "by": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q105584"
+    },
+    "method": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q108403540"
+    },
+    "byLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Rotten Tomatoes"
+    },
+    "methodLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Rotten Tomatoes average of rated reviews"
+    },
+    "when": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2021-10-10T00:00:00Z"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q55102449"
+    },
+    "score": {
+     "type": "literal",
+     "value": "57%"
+    },
+    "by": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q105584"
+    },
+    "method": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q108403393"
+    },
+    "byLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Rotten Tomatoes"
+    },
+    "methodLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Tomatometer score"
+    },
+    "when": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2024-11-25T00:00:00Z"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q55102449"
+    },
+    "score": {
+     "type": "literal",
+     "value": "57/100"
+    },
+    "by": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q150248"
+    },
+    "method": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q106515043"
+    },
+    "byLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Metacritic"
+    },
+    "methodLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Metascore"
+    },
+    "when": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-10-11T00:00:00Z"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q45384"
+    },
+    "score": {
+     "type": "literal",
+     "value": "53/100"
+    },
+    "by": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q150248"
+    },
+    "method": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q106515043"
+    },
+    "byLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Metacritic"
+    },
+    "methodLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Metascore"
+    },
+    "when": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-12-02T00:00:00Z"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q108552200"
+    },
+    "score": {
+     "type": "literal",
+     "value": "1/5"
+    },
+    "by": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1822317"
+    },
+    "byLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Lexicon of international films"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q908213"
+    },
+    "score": {
+     "type": "literal",
+     "value": "38/100"
+    },
+    "by": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q150248"
+    },
+    "method": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q106515043"
+    },
+    "byLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Metacritic"
+    },
+    "methodLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Metascore"
+    },
+    "when": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2024-01-23T00:00:00Z"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q908213"
+    },
+    "score": {
+     "type": "literal",
+     "value": "5.6/10"
+    },
+    "by": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q105584"
+    },
+    "method": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q108403540"
+    },
+    "byLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Rotten Tomatoes"
+    },
+    "methodLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Rotten Tomatoes average of rated reviews"
+    },
+    "when": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2021-10-06T00:00:00Z"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q908213"
+    },
+    "score": {
+     "type": "literal",
+     "value": "51%"
+    },
+    "by": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q105584"
+    },
+    "method": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q108403393"
+    },
+    "byLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Rotten Tomatoes"
+    },
+    "methodLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Tomatometer score"
+    },
+    "when": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2021-10-06T00:00:00Z"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q909149"
+    },
+    "score": {
+     "type": "literal",
+     "value": "88%"
+    },
+    "by": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q105584"
+    },
+    "method": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q108403393"
+    },
+    "byLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Rotten Tomatoes"
+    },
+    "methodLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Tomatometer score"
+    },
+    "when": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2021-10-06T00:00:00Z"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q909149"
+    },
+    "score": {
+     "type": "literal",
+     "value": "6.6/10"
+    },
+    "by": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q105584"
+    },
+    "method": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q108403540"
+    },
+    "byLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Rotten Tomatoes"
+    },
+    "methodLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Rotten Tomatoes average of rated reviews"
+    },
+    "when": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2021-10-06T00:00:00Z"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q494722"
+    },
+    "score": {
+     "type": "literal",
+     "value": "75/100"
+    },
+    "by": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q150248"
+    },
+    "method": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q106515043"
+    },
+    "byLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Metacritic"
+    },
+    "methodLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Metascore"
+    },
+    "when": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-08-30T00:00:00Z"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q42726338"
+    },
+    "score": {
+     "type": "literal",
+     "value": "58/100"
+    },
+    "by": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q150248"
+    },
+    "method": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q106515043"
+    },
+    "byLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Metacritic"
+    },
+    "methodLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Metascore"
+    },
+    "when": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-08-30T00:00:00Z"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q695209"
+    },
+    "score": {
+     "type": "literal",
+     "value": "58/100"
+    },
+    "by": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q150248"
+    },
+    "method": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q106515043"
+    },
+    "byLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Metacritic"
+    },
+    "methodLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Metascore"
+    },
+    "when": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-10-17T00:00:00Z"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q753449"
+    },
+    "score": {
+     "type": "literal",
+     "value": "57/100"
+    },
+    "by": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q150248"
+    },
+    "method": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q106515043"
+    },
+    "byLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Metacritic"
+    },
+    "methodLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Metascore"
+    },
+    "when": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-10-17T00:00:00Z"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q829996"
+    },
+    "score": {
+     "type": "literal",
+     "value": "57/100"
+    },
+    "by": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q150248"
+    },
+    "method": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q106515043"
+    },
+    "byLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Metacritic"
+    },
+    "methodLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Metascore"
+    },
+    "when": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-10-27T00:00:00Z"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q21647114"
+    },
+    "score": {
+     "type": "literal",
+     "value": "34/100"
+    },
+    "by": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q150248"
+    },
+    "method": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q106515043"
+    },
+    "byLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Metacritic"
+    },
+    "methodLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Metascore"
+    },
+    "when": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-11-19T00:00:00Z"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q744102"
+    },
+    "score": {
+     "type": "literal",
+     "value": "59/100"
+    },
+    "by": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q150248"
+    },
+    "method": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q106515043"
+    },
+    "byLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Metacritic"
+    },
+    "methodLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Metascore"
+    },
+    "when": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2026-01-05T00:00:00Z"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q162672"
+    },
+    "score": {
+     "type": "literal",
+     "value": "94%"
+    },
+    "by": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q105584"
+    },
+    "method": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q108403393"
+    },
+    "byLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Rotten Tomatoes"
+    },
+    "methodLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Tomatometer score"
+    },
+    "when": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2026-01-11T00:00:00Z"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q753449"
+    },
+    "score": {
+     "type": "literal",
+     "value": "72%"
+    },
+    "by": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q105584"
+    },
+    "method": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q108403393"
+    },
+    "byLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Rotten Tomatoes"
+    },
+    "methodLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Tomatometer score"
+    },
+    "when": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2026-01-11T00:00:00Z"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q162672"
+    },
+    "score": {
+     "type": "literal",
+     "value": "86/100"
+    },
+    "by": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q150248"
+    },
+    "method": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q106515043"
+    },
+    "byLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Metacritic"
+    },
+    "methodLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Metascore"
+    },
+    "when": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2026-01-11T00:00:00Z"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q532461"
+    },
+    "score": {
+     "type": "literal",
+     "value": "42/100"
+    },
+    "by": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q150248"
+    },
+    "method": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q106515043"
+    },
+    "byLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Metacritic"
+    },
+    "methodLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Metascore"
+    },
+    "when": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2026-01-15T00:00:00Z"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q532461"
+    },
+    "score": {
+     "type": "literal",
+     "value": "23%"
+    },
+    "by": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q105584"
+    },
+    "method": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q108403393"
+    },
+    "byLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Rotten Tomatoes"
+    },
+    "methodLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Tomatometer score"
+    },
+    "when": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2026-01-15T00:00:00Z"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q494722"
+    },
+    "score": {
+     "type": "literal",
+     "value": "88%"
+    },
+    "by": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q105584"
+    },
+    "method": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q108403393"
+    },
+    "byLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Rotten Tomatoes"
+    },
+    "methodLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Tomatometer score"
+    },
+    "when": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2026-01-16T00:00:00Z"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q172241"
+    },
+    "score": {
+     "type": "literal",
+     "value": "9.3/10"
+    },
+    "by": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q37312"
+    },
+    "method": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q107218751"
+    },
+    "byLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "IMDb"
+    },
+    "methodLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "weighted average"
+    },
+    "when": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2026-03-17T00:00:00Z"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q753449"
+    },
+    "score": {
+     "type": "literal",
+     "value": "6.8/10"
+    },
+    "by": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q37312"
+    },
+    "method": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q107218751"
+    },
+    "byLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "IMDb"
+    },
+    "methodLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "weighted average"
+    },
+    "when": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2026-03-23T00:00:00Z"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1131225"
+    },
+    "score": {
+     "type": "literal",
+     "value": "79/100"
+    },
+    "by": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q150248"
+    },
+    "method": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q106515043"
+    },
+    "byLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Metacritic"
+    },
+    "methodLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Metascore"
+    },
+    "when": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2026-11-11T00:00:00Z"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1045023"
+    },
+    "score": {
+     "type": "literal",
+     "value": "4.9/10"
+    },
+    "by": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q105584"
+    },
+    "method": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q108403540"
+    },
+    "byLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Rotten Tomatoes"
+    },
+    "methodLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Rotten Tomatoes average of rated reviews"
+    },
+    "when": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2021-10-06T00:00:00Z"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1045023"
+    },
+    "score": {
+     "type": "literal",
+     "value": "20%"
+    },
+    "by": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q105584"
+    },
+    "method": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q108403393"
+    },
+    "byLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Rotten Tomatoes"
+    },
+    "methodLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Tomatometer score"
+    },
+    "when": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-09T00:00:00Z"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1131225"
+    },
+    "score": {
+     "type": "literal",
+     "value": "68%"
+    },
+    "by": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q105584"
+    },
+    "method": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q108403393"
+    },
+    "byLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Rotten Tomatoes"
+    },
+    "methodLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Tomatometer score"
+    },
+    "when": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-19T00:00:00Z"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1131225"
+    },
+    "score": {
+     "type": "literal",
+     "value": "6/10"
+    },
+    "by": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q105584"
+    },
+    "method": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q108403540"
+    },
+    "byLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Rotten Tomatoes"
+    },
+    "methodLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Rotten Tomatoes average of rated reviews"
+    },
+    "when": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2021-10-06T00:00:00Z"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q162672"
+    },
+    "score": {
+     "type": "literal",
+     "value": "8.3/10"
+    },
+    "by": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q105584"
+    },
+    "method": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q108403540"
+    },
+    "byLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Rotten Tomatoes"
+    },
+    "methodLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Rotten Tomatoes average of rated reviews"
+    },
+    "when": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2021-10-05T00:00:00Z"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q17050502"
+    },
+    "score": {
+     "type": "literal",
+     "value": "4/10"
+    },
+    "by": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q105584"
+    },
+    "method": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q108403540"
+    },
+    "byLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Rotten Tomatoes"
+    },
+    "methodLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Rotten Tomatoes average of rated reviews"
+    },
+    "when": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2021-10-10T00:00:00Z"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q17050502"
+    },
+    "score": {
+     "type": "literal",
+     "value": "38/100"
+    },
+    "by": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q150248"
+    },
+    "method": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q106515043"
+    },
+    "byLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Metacritic"
+    },
+    "methodLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Metascore"
+    },
+    "when": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2023-11-12T00:00:00Z"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q17050502"
+    },
+    "score": {
+     "type": "literal",
+     "value": "11%"
+    },
+    "by": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q105584"
+    },
+    "method": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q108403393"
+    },
+    "byLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Rotten Tomatoes"
+    },
+    "methodLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Tomatometer score"
+    },
+    "when": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2021-10-10T00:00:00Z"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q172241"
+    },
+    "score": {
+     "type": "literal",
+     "value": "89%"
+    },
+    "by": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q105584"
+    },
+    "method": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q108403393"
+    },
+    "byLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Rotten Tomatoes"
+    },
+    "methodLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Tomatometer score"
+    },
+    "when": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-09-10T00:00:00Z"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q172241"
+    },
+    "score": {
+     "type": "literal",
+     "value": "95%"
+    },
+    "by": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3561957"
+    },
+    "byLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Česko-Slovenská filmová databáze"
+    },
+    "when": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2021-01-24T00:00:00Z"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q172241"
+    },
+    "score": {
+     "type": "literal",
+     "value": "8.0/10"
+    },
+    "by": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q105584"
+    },
+    "method": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q108403540"
+    },
+    "byLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Rotten Tomatoes"
+    },
+    "methodLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Rotten Tomatoes average of rated reviews"
+    },
+    "when": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-04-14T00:00:00Z"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q172241"
+    },
+    "score": {
+     "type": "literal",
+     "value": "4,42/5"
+    },
+    "by": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q2158761"
+    },
+    "byLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "MovieMeter"
+    },
+    "when": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2021-12-18T00:00:00Z"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q172241"
+    },
+    "score": {
+     "type": "literal",
+     "value": "82/100"
+    },
+    "by": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q150248"
+    },
+    "method": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q106515043"
+    },
+    "byLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Metacritic"
+    },
+    "methodLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Metascore"
+    },
+    "when": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-09-10T00:00:00Z"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q172241"
+    },
+    "score": {
+     "type": "literal",
+     "value": "99/100"
+    },
+    "by": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q59315430"
+    },
+    "byLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "JustWatch"
+    },
+    "when": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2024-04-15T00:00:00Z"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q21647114"
+    },
+    "score": {
+     "type": "literal",
+     "value": "4.1/10"
+    },
+    "by": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q105584"
+    },
+    "method": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q108403540"
+    },
+    "byLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Rotten Tomatoes"
+    },
+    "methodLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Rotten Tomatoes average of rated reviews"
+    },
+    "when": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2021-10-10T00:00:00Z"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q21647114"
+    },
+    "score": {
+     "type": "literal",
+     "value": "16%"
+    },
+    "by": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q105584"
+    },
+    "method": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q108403393"
+    },
+    "byLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Rotten Tomatoes"
+    },
+    "methodLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Tomatometer score"
+    },
+    "when": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2024-11-25T00:00:00Z"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q25136484"
+    },
+    "score": {
+     "type": "literal",
+     "value": "69/100"
+    },
+    "by": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q150248"
+    },
+    "method": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q106515043"
+    },
+    "byLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Metacritic"
+    },
+    "methodLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Metascore"
+    },
+    "when": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-07-14T00:00:00Z"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q25136484"
+    },
+    "score": {
+     "type": "literal",
+     "value": "85%"
+    },
+    "by": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q105584"
+    },
+    "method": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q108403393"
+    },
+    "byLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Rotten Tomatoes"
+    },
+    "methodLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Tomatometer score"
+    },
+    "when": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2024-08-02T00:00:00Z"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q25136484"
+    },
+    "score": {
+     "type": "literal",
+     "value": "7.3/10"
+    },
+    "by": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q105584"
+    },
+    "method": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q108403540"
+    },
+    "byLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Rotten Tomatoes"
+    },
+    "methodLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Rotten Tomatoes average of rated reviews"
+    },
+    "when": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2021-10-10T00:00:00Z"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q387603"
+    },
+    "score": {
+     "type": "literal",
+     "value": "46%"
+    },
+    "by": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q105584"
+    },
+    "method": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q108403393"
+    },
+    "byLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Rotten Tomatoes"
+    },
+    "methodLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Tomatometer score"
+    },
+    "when": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2024-12-16T00:00:00Z"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q387603"
+    },
+    "score": {
+     "type": "literal",
+     "value": "4.7/10"
+    },
+    "by": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q105584"
+    },
+    "method": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q108403540"
+    },
+    "byLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Rotten Tomatoes"
+    },
+    "methodLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Rotten Tomatoes average of rated reviews"
+    },
+    "when": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2021-10-05T00:00:00Z"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q387603"
+    },
+    "score": {
+     "type": "literal",
+     "value": "54/100"
+    },
+    "by": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q150248"
+    },
+    "method": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q106515043"
+    },
+    "byLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Metacritic"
+    },
+    "methodLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Metascore"
+    },
+    "when": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2024-01-23T00:00:00Z"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q42726338"
+    },
+    "score": {
+     "type": "literal",
+     "value": "62%"
+    },
+    "by": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q105584"
+    },
+    "method": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q108403393"
+    },
+    "byLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Rotten Tomatoes"
+    },
+    "methodLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Tomatometer score"
+    },
+    "when": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2024-10-10T00:00:00Z"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q42726338"
+    },
+    "score": {
+     "type": "literal",
+     "value": "6.1/10"
+    },
+    "by": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q105584"
+    },
+    "method": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q108403540"
+    },
+    "byLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Rotten Tomatoes"
+    },
+    "methodLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Rotten Tomatoes average of rated reviews"
+    },
+    "when": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2021-10-10T00:00:00Z"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q494722"
+    },
+    "score": {
+     "type": "literal",
+     "value": "8/10"
+    },
+    "by": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q105584"
+    },
+    "method": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q108403540"
+    },
+    "byLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Rotten Tomatoes"
+    },
+    "methodLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Rotten Tomatoes average of rated reviews"
+    },
+    "when": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2021-10-06T00:00:00Z"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q532461"
+    },
+    "score": {
+     "type": "literal",
+     "value": "4.1/10"
+    },
+    "by": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q105584"
+    },
+    "method": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q108403540"
+    },
+    "byLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Rotten Tomatoes"
+    },
+    "methodLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Rotten Tomatoes average of rated reviews"
+    },
+    "when": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2021-10-06T00:00:00Z"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q695209"
+    },
+    "score": {
+     "type": "literal",
+     "value": "73%"
+    },
+    "by": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q105584"
+    },
+    "method": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q108403393"
+    },
+    "byLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Rotten Tomatoes"
+    },
+    "methodLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Tomatometer score"
+    },
+    "when": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2024-10-27T00:00:00Z"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q695209"
+    },
+    "score": {
+     "type": "literal",
+     "value": "6.5/10"
+    },
+    "by": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q105584"
+    },
+    "method": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q108403540"
+    },
+    "byLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Rotten Tomatoes"
+    },
+    "methodLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Rotten Tomatoes average of rated reviews"
+    },
+    "when": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2021-10-06T00:00:00Z"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q727223"
+    },
+    "score": {
+     "type": "literal",
+     "value": "5.7/10"
+    },
+    "by": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q105584"
+    },
+    "method": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q108403540"
+    },
+    "byLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Rotten Tomatoes"
+    },
+    "methodLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Rotten Tomatoes average of rated reviews"
+    },
+    "when": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2021-10-06T00:00:00Z"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q727223"
+    },
+    "score": {
+     "type": "literal",
+     "value": "50%"
+    },
+    "by": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q105584"
+    },
+    "method": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q108403393"
+    },
+    "byLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Rotten Tomatoes"
+    },
+    "methodLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Tomatometer score"
+    },
+    "when": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2021-10-06T00:00:00Z"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q744102"
+    },
+    "score": {
+     "type": "literal",
+     "value": "6.4/10"
+    },
+    "by": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q105584"
+    },
+    "method": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q108403540"
+    },
+    "byLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Rotten Tomatoes"
+    },
+    "methodLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Rotten Tomatoes average of rated reviews"
+    },
+    "when": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2021-10-06T00:00:00Z"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q744102"
+    },
+    "score": {
+     "type": "literal",
+     "value": "74%"
+    },
+    "by": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q105584"
+    },
+    "method": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q108403393"
+    },
+    "byLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Rotten Tomatoes"
+    },
+    "methodLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Tomatometer score"
+    },
+    "when": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2021-10-06T00:00:00Z"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q753449"
+    },
+    "score": {
+     "type": "literal",
+     "value": "5.9/10"
+    },
+    "by": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q105584"
+    },
+    "method": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q108403540"
+    },
+    "byLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Rotten Tomatoes"
+    },
+    "methodLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Rotten Tomatoes average of rated reviews"
+    },
+    "when": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2021-10-06T00:00:00Z"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q829996"
+    },
+    "score": {
+     "type": "literal",
+     "value": "5.6/10"
+    },
+    "by": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q105584"
+    },
+    "method": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q108403540"
+    },
+    "byLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Rotten Tomatoes"
+    },
+    "methodLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Rotten Tomatoes average of rated reviews"
+    },
+    "when": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2021-10-06T00:00:00Z"
+    }
+   },
+   {
+    "work": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q829996"
+    },
+    "score": {
+     "type": "literal",
+     "value": "62%"
+    },
+    "by": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q105584"
+    },
+    "method": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q108403393"
+    },
+    "byLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Rotten Tomatoes"
+    },
+    "methodLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Tomatometer score"
+    },
+    "when": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2021-10-06T00:00:00Z"
+    }
+   }
+  ]
+ }
+}
