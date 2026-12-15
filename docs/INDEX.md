@@ -43,7 +43,7 @@
 | `docs/refresh.md` | Weekly run contract: collect, prepare, compare, freeze last year, write, commit, the letter issue |
 | `tests/fixtures/broken/` | Substituted inputs for the button: each folder overrides a few files of the sample |
 | `tests/test_refresh.py` | Contract tests for the weekly run on copies of the sample with a fake writer |
-| `README.md` | Public description: what is in it, the 2020/2021 border, sources and licences, definitions, roles |
+| `README.md` | Public description: what is in it, the 2020/2021 break, sources and licenses, definitions, roles |
 | `LICENSE` | MIT, code only (data licences are in the README) |
 | `src/parse_wikipedia.py` | Reads one year's number-one page into week rows (rowspan per column, `LayoutError`) |
 | `src/prepare.py` | Loads files into DuckDB, runs `sql/*.sql` in the order of `SQL_ORDER`, writes the six CSVs; CLI `python -m src.prepare` |

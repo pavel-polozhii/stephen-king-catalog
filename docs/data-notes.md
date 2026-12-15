@@ -63,7 +63,8 @@ Facts measured on the collected answers, 2026-11-11, by short one-off queries ov
 - Link of the 98 releases to the 122 candidate books (through "based on", or the collection the
   source is part of, when the collection is not newer than the release): 67 directly, 27 through a
   collection, 4 without a book - `Creepshow` (stories `The Crate`, `Weeds`), `The Dark Tower` 2017
-  (the cycle), `Jordan Hates the Writing` (no source). 53 distinct books get a release.
+  (the cycle), `Jordan Hates the Writing` (no source). 53 distinct books get a release. Later `The Dark Tower`
+  2017 was linked to the cycle by hand (`book_override` in `tests/reference/adaptations.csv`).
 - Sources with several releases (candidates for `remake` / `sequel` / `prequel`): Carrie
   (1976, The Rage: Carrie 2 1999, 2002, 2013, a 2026 miniseries), 'Salem's Lot (1979, 2004, 2024), It
   (1990, Woh 1998, 2017, It: Chapter Two 2019, It: Welcome to Derry 2025), Pet Sematary (1989, 2019,
