@@ -7,5 +7,3 @@ secrets/
 .env
 stephen-king-catalog-*.json
 *service-account*.json
-docs/tableau-guide.md
-docs/key-guide.md

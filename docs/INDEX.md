@@ -3,7 +3,7 @@
 | Path | What it is |
 |---|---|
 | `requirements.txt` | Pinned Python packages (same versions as the rides project) |
-| `.gitignore` | Raw answers, keys and the local Tableau guide stay out of git |
+| `.gitignore` | Raw answers and keys stay out of git |
 | `.claude/check.sh` | Test runner: pytest with the project's virtualenv |
 | `docs/data-notes.md` | Facts measured on the collected answers; why the definitions are what they are |
 | `config/settings.yaml` | Every threshold, address, pause and path |
