@@ -96,4 +96,4 @@ GOOGLE_KEY_FILE=~/.secrets/nyc-rideshare-sheets.json SHEET_ID_TEST=<id> \
 
 ## Links
 
-Called by the weekly GitHub run after its checks (`docs/refresh.md`, not built yet) and by hand for the first live write (after approval); the live sheet is read by Tableau Public.
+Called by hand (after approval); the weekly GitHub run that would call it is a design only (`docs/refresh.md`, not built); the live sheet is read by Tableau Public.

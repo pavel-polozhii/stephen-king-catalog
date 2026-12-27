@@ -82,10 +82,8 @@ The `prepare` step turns this data and a set of hand-checked mapping tables (`te
 tables. The tables are written to a Google Sheet that feeds the Tableau Public dashboard. Wikipedia lists
 for 2021-2024 are frozen in Git.
 
-A weekly GitHub Actions workflow is designed but not built yet. Its specification and tests are already written
-(`docs/refresh.md`); the tests are skipped until the workflow exists. The workflow will run the `collect` and `prepare`
-steps. It will then check that no book has disappeared since the previous run. Finally, it will write the
-tables to the sheet and commit the changes. For now, collecting, preparing and writing to the sheet are done by hand. The current tables were built on 2026-11-12 from data collected on 2026-11-11.
+The tables are updated by hand, not on a schedule, because the catalog changes slowly: King publishes one or two
+books a year. The current tables were built on 2026-11-12 from data collected on 2026-11-11.
 
 ```bash
 python3.13 -m venv .venv && .venv/bin/pip install -r requirements.txt

@@ -240,6 +240,6 @@ Comma-separated, UTF-8, header row. Every count column ends in `_n` and is an in
 
 ## Links
 
-The weekly run (designed, not built yet) calls `prepare.run`, turns `candidates` into the review issue and
+The weekly run (a design only, not built) calls `prepare.run`, turns `candidates` into the review issue and
 `problems` into a red run. The sheet writer writes `data/sheets/`. Rides' prepare (`nyc-rideshare-analysis`,
 `docs/prepare.md`) gave the CSV rules; the rest is new: no rides module joins open records like these.

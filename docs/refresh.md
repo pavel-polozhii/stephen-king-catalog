@@ -1,7 +1,7 @@
 # Refresh (the weekly scheduled run)
 
-**Status: designed, not built yet.** This page is the contract; `src/refresh.py` and the workflow do not
-exist yet, and their tests are skipped until they do.
+**Status: a design only, not built.** The catalog changes too rarely for a weekly run, so the tables are updated
+by hand. `src/refresh.py` and the workflow do not exist, and their tests are skipped.
 
 ## Purpose
 

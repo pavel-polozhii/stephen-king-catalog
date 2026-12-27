@@ -152,7 +152,7 @@ exit 1, the later collectors are not run.
 
 ## Links
 
-Prepare reads `raw/` and `data/frozen/`. The weekly run (designed, not built yet) calls the collectors
+Prepare reads `raw/` and `data/frozen/`. The weekly run (a design only, not built) calls the collectors
 and decides freezing. Retry approach (wait, retry, then error; a refusal is never "nothing new") follows
 `nyc-rideshare-analysis/src/download.py` (`_with_retries`, `_request`); the code differs because these
 are API answers, not resumable files.
